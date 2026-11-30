@@ -1,6 +1,6 @@
 {
   "fuente": "Periódico Oficial del Gobierno del Estado de Guanajuato — H. Congreso del Estado de Guanajuato",
-  "version": "2026-08-04",
+  "version": "2026-11-06",
   "articulos": [
     {
       "clave": "001",
@@ -46,11 +46,12 @@
       "etiqueta": "Artículo 3",
       "titulo": "TÍTULO PRIMERO",
       "capitulo": "",
-      "ultima_reforma": "2025-05-19",
-      "num_reformas": 2,
+      "ultima_reforma": "2026-11-06",
+      "num_reformas": 3,
       "reformas": [
         "2020-07-13",
-        "2025-05-19"
+        "2025-05-19",
+        "2026-11-06"
       ],
       "archivo": "articulos/003.md"
     },
@@ -140,11 +141,11 @@
       "etiqueta": "Artículo 9",
       "titulo": "TÍTULO PRIMERO",
       "capitulo": "",
-      "ultima_reforma": "2023-06-02",
+      "ultima_reforma": "2026-11-06",
       "num_reformas": 2,
       "reformas": [
         "2010-02-26",
-        "2023-06-02"
+        "2026-11-06"
       ],
       "archivo": "articulos/009.md"
     },
@@ -467,12 +468,15 @@
       "etiqueta": "Artículo 31",
       "titulo": "TITULO TERCERO",
       "capitulo": "",
-      "ultima_reforma": "2026-05-27",
-      "num_reformas": 3,
+      "ultima_reforma": "2026-11-06",
+      "num_reformas": 6,
       "reformas": [
         "1984-02-17",
         "2014-06-27",
-        "2026-05-27"
+        "2016-09-06",
+        "2025-08-15",
+        "2026-05-27",
+        "2026-11-06"
       ],
       "archivo": "articulos/031.md"
     },
@@ -939,8 +943,8 @@
       "etiqueta": "Artículo 63",
       "titulo": "TITULO QUINTO",
       "capitulo": "",
-      "ultima_reforma": "2026-05-27",
-      "num_reformas": 18,
+      "ultima_reforma": "2026-11-06",
+      "num_reformas": 19,
       "reformas": [
         "1984-02-17",
         "1985-12-27",
@@ -959,7 +963,8 @@
         "2020-07-24",
         "2020-09-07",
         "2025-08-15",
-        "2026-05-27"
+        "2026-05-27",
+        "2026-11-06"
       ],
       "archivo": "articulos/063.md"
     },
@@ -1258,11 +1263,14 @@
       "etiqueta": "Artículo 82",
       "titulo": "TITULO QUINTO",
       "capitulo": "",
-      "ultima_reforma": "2025-08-15",
-      "num_reformas": 2,
+      "ultima_reforma": "2026-11-06",
+      "num_reformas": 5,
       "reformas": [
         "1984-02-17",
-        "2025-08-15"
+        "1996-12-24",
+        "2017-07-14",
+        "2025-08-15",
+        "2026-11-06"
       ],
       "archivo": "articulos/082.md"
     },
@@ -1288,10 +1296,11 @@
       "etiqueta": "Artículo 84",
       "titulo": "TITULO QUINTO",
       "capitulo": "",
-      "ultima_reforma": "2025-08-15",
-      "num_reformas": 1,
+      "ultima_reforma": "2026-11-06",
+      "num_reformas": 2,
       "reformas": [
-        "2025-08-15"
+        "2025-08-15",
+        "2026-11-06"
       ],
       "archivo": "articulos/084.md"
     },
@@ -1302,10 +1311,11 @@
       "etiqueta": "Artículo 85",
       "titulo": "TITULO QUINTO",
       "capitulo": "",
-      "ultima_reforma": "2025-08-15",
-      "num_reformas": 1,
+      "ultima_reforma": "2026-11-06",
+      "num_reformas": 2,
       "reformas": [
-        "2025-08-15"
+        "2025-08-15",
+        "2026-11-06"
       ],
       "archivo": "articulos/085.md"
     },
@@ -1316,10 +1326,12 @@
       "etiqueta": "Artículo 86",
       "titulo": "TITULO QUINTO",
       "capitulo": "",
-      "ultima_reforma": "2025-08-15",
-      "num_reformas": 1,
+      "ultima_reforma": "2026-11-06",
+      "num_reformas": 3,
       "reformas": [
-        "2025-08-15"
+        "2017-07-14",
+        "2025-08-15",
+        "2026-11-06"
       ],
       "archivo": "articulos/086.md"
     },
@@ -1330,10 +1342,11 @@
       "etiqueta": "Artículo 86 Bis",
       "titulo": "TITULO QUINTO",
       "capitulo": "",
-      "ultima_reforma": "2025-08-15",
-      "num_reformas": 1,
+      "ultima_reforma": "2026-11-06",
+      "num_reformas": 2,
       "reformas": [
-        "2025-08-15"
+        "2025-08-15",
+        "2026-11-06"
       ],
       "archivo": "articulos/086-bis.md"
     },
@@ -1359,7 +1372,7 @@
       "etiqueta": "Artículo 88",
       "titulo": "TITULO QUINTO",
       "capitulo": "",
-      "ultima_reforma": "2025-08-18",
+      "ultima_reforma": "2026-11-06",
       "num_reformas": 8,
       "reformas": [
         "1996-12-24",
@@ -1369,7 +1382,7 @@
         "2017-07-14",
         "2018-04-26",
         "2025-08-15",
-        "2025-08-18"
+        "2026-11-06"
       ],
       "archivo": "articulos/088.md"
     },
@@ -1380,13 +1393,17 @@
       "etiqueta": "Artículo 89",
       "titulo": "TITULO QUINTO",
       "capitulo": "",
-      "ultima_reforma": "2025-08-15",
-      "num_reformas": 4,
+      "ultima_reforma": "2026-11-06",
+      "num_reformas": 8,
       "reformas": [
         "2006-11-07",
         "2010-03-05",
         "2015-12-22",
-        "2025-08-15"
+        "2017-07-14",
+        "2025-08-15",
+        "2026-06-01",
+        "2026-06-05",
+        "2026-11-06"
       ],
       "archivo": "articulos/089.md"
     },
@@ -1442,10 +1459,11 @@
       "etiqueta": "Artículo 93",
       "titulo": "TITULO QUINTO",
       "capitulo": "",
-      "ultima_reforma": "2025-08-15",
-      "num_reformas": 1,
+      "ultima_reforma": "2026-11-06",
+      "num_reformas": 2,
       "reformas": [
-        "2025-08-15"
+        "2025-08-15",
+        "2026-11-06"
       ],
       "archivo": "articulos/093.md"
     },
@@ -1456,11 +1474,12 @@
       "etiqueta": "Artículo 94",
       "titulo": "TITULO QUINTO",
       "capitulo": "",
-      "ultima_reforma": "2025-08-15",
-      "num_reformas": 2,
+      "ultima_reforma": "2026-11-06",
+      "num_reformas": 3,
       "reformas": [
         "2017-07-14",
-        "2025-08-15"
+        "2025-08-15",
+        "2026-11-06"
       ],
       "archivo": "articulos/094.md"
     },
@@ -2018,12 +2037,12 @@
       "etiqueta": "Artículo 132",
       "titulo": "TÍTULO NOVENO",
       "capitulo": "",
-      "ultima_reforma": "2025-08-15",
+      "ultima_reforma": "2026-11-06",
       "num_reformas": 3,
       "reformas": [
         "1984-02-17",
         "2016-09-06",
-        "2025-08-15"
+        "2026-11-06"
       ],
       "archivo": "articulos/132.md"
     },
