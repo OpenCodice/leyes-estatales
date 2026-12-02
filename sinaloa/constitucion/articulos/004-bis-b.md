@@ -60,9 +60,7 @@ El Estado y los Municipios deberán garantizar el acceso a internet gratuito ina
 
 (Adic. Según Decreto No. 612, de fecha 24 de enero del 2017, publicado en el P.O. No. 016 de fecha 01 de febrero de 2017).
 
-XI. Toda familia tiene derecho a disfrutar de vivienda digna y decorosa. La Ley establecerá los instrumentos y apoyos necesarios a fin de alcanzar tal objetivo.
-
-(Adic. Según Decreto No. 86, de fecha 7 de marzo del 2017, publicado en el P.O. No. 034 de fecha 15 de marzo de 2017)
+XI. Toda persona tiene derecho a disfrutar de vivienda adecuada en condiciones de igualdad y no discriminación. La Ley establecerá los instrumentos y apoyos necesarios a fin de alcanzar tal objetivo. (Ref. Según Decreto No. 562, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 143, de fecha 30 de noviembre de 2026.)
 
 XII. Toda persona tiene derecho a que se respete su integridad personal. El Estado y los Municipios establecerán las medidas necesarias para protegerlas contra cualquier acto de desaparición forzada y desaparición cometida por particulares; y contra la tortura y otros tratos o penas crueles, inhumanos o degradantes.
 
