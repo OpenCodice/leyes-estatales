@@ -1,6 +1,6 @@
 {
   "fuente": "Periódico Oficial del Gobierno del Estado de Zacatecas — Poder Legislativo del Estado de Zacatecas",
-  "version": "2026-09-16",
+  "version": "2026-11-28",
   "articulos": [
     {
       "clave": "001",
@@ -1461,10 +1461,11 @@
       "etiqueta": "Artículo 90 Ter",
       "titulo": "TÍTULO IV",
       "capitulo": "CAPÍTULO TERCERO",
-      "ultima_reforma": "2025-01-14",
-      "num_reformas": 1,
+      "ultima_reforma": "2026-11-28",
+      "num_reformas": 2,
       "reformas": [
-        "2025-01-14"
+        "2025-01-14",
+        "2026-11-28"
       ],
       "archivo": "articulos/090-ter.md"
     },
@@ -1613,8 +1614,8 @@
       "etiqueta": "Artículo 100",
       "titulo": "TÍTULO IV",
       "capitulo": "CAPÍTULO TERCERO",
-      "ultima_reforma": "2025-01-14",
-      "num_reformas": 8,
+      "ultima_reforma": "2026-11-28",
+      "num_reformas": 9,
       "reformas": [
         "1999-05-26",
         "2000-05-10",
@@ -1623,7 +1624,8 @@
         "2017-03-22",
         "2018-07-07",
         "2023-07-01",
-        "2025-01-14"
+        "2025-01-14",
+        "2026-11-28"
       ],
       "archivo": "articulos/100.md"
     },
@@ -1916,14 +1918,15 @@
       "etiqueta": "Artículo 119",
       "titulo": "TÍTULO V",
       "capitulo": "CAPÍTULO SEGUNDO",
-      "ultima_reforma": "2026-09-16",
-      "num_reformas": 5,
+      "ultima_reforma": "2026-11-28",
+      "num_reformas": 6,
       "reformas": [
         "2001-08-01",
         "2009-06-17",
         "2010-12-11",
         "2012-10-03",
-        "2026-09-16"
+        "2026-09-16",
+        "2026-11-28"
       ],
       "archivo": "articulos/119.md"
     },
@@ -2117,9 +2120,11 @@
       "etiqueta": "Artículo 133",
       "titulo": "TÍTULO VI",
       "capitulo": "CAPÍTULO SEGUNDO",
-      "ultima_reforma": null,
-      "num_reformas": 0,
-      "reformas": [],
+      "ultima_reforma": "2026-11-28",
+      "num_reformas": 1,
+      "reformas": [
+        "2026-11-28"
+      ],
       "archivo": "articulos/133.md"
     },
     {
@@ -2274,9 +2279,11 @@
       "etiqueta": "Artículo 145",
       "titulo": "TÍTULO VI",
       "capitulo": "CAPÍTULO CUARTO",
-      "ultima_reforma": null,
-      "num_reformas": 0,
-      "reformas": [],
+      "ultima_reforma": "2026-11-28",
+      "num_reformas": 1,
+      "reformas": [
+        "2026-11-28"
+      ],
       "archivo": "articulos/145.md"
     },
     {
