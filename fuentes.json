@@ -2349,14 +2349,14 @@
       "url": "https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/62e8f5b3cd953719619c0cdb71e7b094_2026-06-08.pdf",
       "estado": "excluida",
       "motivo": "La revisión completa contra el PDF encontró defectos de extracción: 220: al final del artículo 220 quedó colado un párrafo que no es de la ley: «Artículo segundo. Se expide la Ley de Procuración de Justicia Ambiental y Urbana del Estado de Yucatán, para quedar como sigue:»",
-      "fecha": "2026-12-01",
+      "fecha": "2026-12-04",
       "pdf": {
         "sha256": "5f2c01393fb8ad2efa7ea9782c37edbbb7b4e8bf63995f0264e6b73a7d878fae",
         "bytes": 1314430,
         "etag": "\"140e7e-653c0d68ad4d5\"",
         "last_modified": "Mon, 08 Jun 2026 16:52:38 GMT"
       },
-      "extractor": "4809927ec45d4093"
+      "extractor": "2e948473d31a2935"
     },
     {
       "clave": "yucatan/ley-de-educacion",
@@ -2369,14 +2369,14 @@
       "url": "https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/7314a13cd808930fc4745f90ea39e404_2026-10-22.pdf",
       "estado": "excluida",
       "motivo": "La revisión completa contra el PDF encontró defectos de extracción: 161: el artículo 161 absorbió todo lo posterior al articulado: tras el último párrafo y la nota «Artículo adicionado D.O. 23-07-2024» quedaron pegados «Artículos transitorios» con los transitorios Primero ",
-      "fecha": "2026-12-01",
+      "fecha": "2026-12-04",
       "pdf": {
         "sha256": "6d68390feed9ab100f4c599378dac2e52e27412f3d519b7438b308ab1c6ee1d6",
         "bytes": 1046795,
         "etag": "\"ff90b-65e720b379b0e\"",
         "last_modified": "Thu, 22 Oct 2026 18:29:27 GMT"
       },
-      "extractor": "4809927ec45d4093"
+      "extractor": "2e948473d31a2935"
     },
     {
       "clave": "yucatan/ley-de-gobierno-de-los-municipios",
@@ -2527,14 +2527,14 @@
       "url": "https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/7d1932a70d6d511d202eb3b093cceaa8_2024-08-06.pdf",
       "estado": "excluida",
       "motivo": "La revisión completa contra el PDF encontró defectos de extracción: 016: la fracción V («La posibilidad de considerar la participación del sector social y privado…») quedó pegada al final de la fracción IV en el mismo párrafo («…para que entre en vigor V. La posibilidad…»)",
-      "fecha": "2026-12-01",
+      "fecha": "2026-12-04",
       "pdf": {
         "sha256": "82e0fe5ee1acdc8d806060e10fc4f174fcf4b93801d5bfe4192a0e5681ae7c38",
         "bytes": 1222067,
         "etag": "\"12a5b3-61f09c2dde162\"",
         "last_modified": "Tue, 06 Aug 2024 20:37:24 GMT"
       },
-      "extractor": "4809927ec45d4093"
+      "extractor": "2e948473d31a2935"
     },
     {
       "clave": "yucatan/ley-de-salud",
