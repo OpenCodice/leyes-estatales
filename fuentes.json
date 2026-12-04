@@ -2006,7 +2006,7 @@
         "etag": null,
         "last_modified": null
       },
-      "extractor": "cb1c9f67a28331cf",
+      "extractor": "b2cf5f433831dfc0",
       "reparacion": {
         "intentos": 3,
         "agotada": true
@@ -2030,8 +2030,8 @@
         "etag": null,
         "last_modified": null
       },
-      "extractor": "cb1c9f67a28331cf",
-      "extractor_sha": "e598b0ba0bd9d8cf9287423dd55bedb34ceae7f9",
+      "extractor": "b2cf5f433831dfc0",
+      "extractor_sha": "e7bfa2b20360aadebe4ac59558c31e02807b812e",
       "alta": {
         "fecha": "2026-12-04",
         "via": "limpia"
@@ -2047,7 +2047,7 @@
       "indice": "https://www.legisver.gob.mx/Inicio.php?p=co",
       "url": "https://www.legisver.gob.mx/leyes/LeyesPDF/CPROCEDIMIENTOSCIVILES03072020F.pdf",
       "estado": "excluida",
-      "motivo": "1 unidades no reproducen el PDF (veracruz/codigo-de-procedimientos-civiles/339)",
+      "motivo": "La revisión completa contra el PDF encontró defectos de extracción: 542-l: el art. 542-LL (pág. 119, «Contra la resolución que se dicte, procederá la apelación en ambos efectos.») no tiene archivo propio: su nota «(ADICIONADO, G.O. 31 DE MARZO DE 1988)», el rótulo «ARTICULO  Sin arreglo automático tras 3 intentos: se reintenta cuando cambie su PDF.",
       "fecha": "2026-12-04",
       "pdf": {
         "sha256": "730fd1e4af1ec177cc70f373a207f1199fe75b361fa83e596a77a54e38a0e681",
@@ -2055,7 +2055,11 @@
         "etag": null,
         "last_modified": null
       },
-      "extractor": "cb1c9f67a28331cf"
+      "extractor": "b2cf5f433831dfc0",
+      "reparacion": {
+        "intentos": 3,
+        "agotada": true
+      }
     },
     {
       "clave": "veracruz/codigo-electoral",
@@ -2075,8 +2079,8 @@
         "etag": null,
         "last_modified": null
       },
-      "extractor": "cb1c9f67a28331cf",
-      "extractor_sha": "e598b0ba0bd9d8cf9287423dd55bedb34ceae7f9",
+      "extractor": "b2cf5f433831dfc0",
+      "extractor_sha": "e7bfa2b20360aadebe4ac59558c31e02807b812e",
       "alta": {
         "fecha": "2026-12-04",
         "via": "limpia"
@@ -2092,7 +2096,7 @@
       "indice": "https://www.legisver.gob.mx/Inicio.php?p=co",
       "url": "https://www.legisver.gob.mx/leyes/LeyesPDF/CODIGOFINANCIEROPARAELEDODEVERACRUZ05112026.pdf",
       "estado": "excluida",
-      "motivo": "La revisión completa contra el PDF encontró defectos de extracción: 009-bis: en el primer párrafo quedó la palabra suelta «Página» dentro de la frase «emitida por el Página Servicio de Administración Tributaria»; no es texto de la ley (palabra de página colada en el renglón de; 136-j: la tabla de cuotas (TIPO DE VEHÍCULOS … HELICÓPTEROS 551.00) quedó unida en un mismo párrafo con el párrafo siguiente «Tratándose de motocicletas de más de diez años…», que en el PDF está en otra pági; 136-m: la tabla de factores (Años de antigüedad … 9 0.500) quedó unida en un mismo párrafo con el párrafo siguiente «Para los efectos de este artículo, los años de antigüedad…», que en el PDF es un párrafo a; 186: al final del artículo quedó la anotación editorial del Congreso «*Nota de Editor: Modificada su numeración por corrimiento, por la adición de la fracción XLII, del decreto 236 de fecha 1 de julio de 2",
+      "motivo": "La revisión completa contra el PDF encontró defectos de extracción: 009-bis: en el primer párrafo quedó la palabra suelta «Página» dentro de la frase «emitida por el Página Servicio de Administración Tributaria»; no es texto de la ley (palabra de página colada en el renglón de Sin arreglo automático tras 3 intentos: se reintenta cuando cambie su PDF.",
       "fecha": "2026-12-04",
       "pdf": {
         "sha256": "12c1787c181824cb9a70c0dc0d99583ac454033d9679cfb4ddc0bf4e8a727831",
@@ -2100,7 +2104,11 @@
         "etag": null,
         "last_modified": null
       },
-      "extractor": "cb1c9f67a28331cf"
+      "extractor": "b2cf5f433831dfc0",
+      "reparacion": {
+        "intentos": 3,
+        "agotada": true
+      }
     },
     {
       "clave": "veracruz/codigo-hacendario-municipal",
@@ -2111,16 +2119,21 @@
       "medio": "Gaceta Oficial del Estado de Veracruz de Ignacio de la Llave",
       "indice": "https://www.legisver.gob.mx/Inicio.php?p=co",
       "url": "https://www.legisver.gob.mx/leyes/LeyesPDF/CODIGOHACENDARIOMUNICIPALPARAELESTADODEVERACRUZ18092026.pdf",
-      "estado": "excluida",
-      "motivo": "La revisión completa contra el PDF encontró defectos de extracción: 022: la nota «(ADICIONDAO, G.O. |5 DE MARZO DE 2017)» quedó como último párrafo del art. 22; en el PDF va justo antes del rótulo «Artículo 22 Bis.» y es de ese artículo (debería ser el primer párrafo de 02; 112: párrafo partido a media oración: «…multa de 32.888 a» / «548.135 UMA, a quien entregue…»; en el PDF es un solo párrafo (salto de renglón de página/línea, sin espacio de párrafo).; 422: el segundo párrafo («El Ayuntamiento podrá comprometer hasta el treinta por ciento… inversión prioritaria») quedó unido con el tercero («El Municipio y las entidades podrán otorgar en garantía ingreso",
-      "fecha": "2026-12-04",
+      "estado": "incluida",
+      "version": null,
+      "unidades": 499,
       "pdf": {
         "sha256": "5f028a4b123919c44cbece7a95271b5b8b922cae0b9e448b4f943b4446f6667e",
         "bytes": 1671831,
         "etag": null,
         "last_modified": null
       },
-      "extractor": "cb1c9f67a28331cf"
+      "extractor": "b2cf5f433831dfc0",
+      "extractor_sha": "e7bfa2b20360aadebe4ac59558c31e02807b812e",
+      "alta": {
+        "fecha": "2026-12-04",
+        "via": "limpia"
+      }
     },
     {
       "clave": "veracruz/codigo-penal",
@@ -2130,9 +2143,17 @@
       "parser": "articulado",
       "medio": "Gaceta Oficial del Estado de Veracruz de Ignacio de la Llave",
       "indice": "https://www.legisver.gob.mx/Inicio.php?p=co",
+      "url": "https://www.legisver.gob.mx/leyes/LeyesPDF/CODIGOPENAL27112026.pdf",
       "estado": "excluida",
-      "motivo": "Varios capítulos y artículos (267, 282, 299, 309, 336, 345) quedan absorbidos por el artículo anterior o con el encabezado del capítulo pegado: la extracción no queda fiel.",
-      "fecha": "2026-12-04"
+      "motivo": "El filtro de forma, previo a la revisión completa contra el PDF, encontró defectos de extracción: 163: el último párrafo «(DECLARADO INVALIDO POR EXTENSIÓN POR SENTENCIA DE LA SCJN)*» tiene forma de epígrafe o encabezado de lo que sigue, no de texto del artículo; 163-bis: el último párrafo «(DECLARADO INVALIDO POR EXTENSIÓN POR SENTENCIA DE LA SCJN)*» tiene forma de epígrafe o encabezado de lo que sigue, no de texto del artículo; 164: el último párrafo «(DECLARADO INVALIDO POR EXTENSIÓN POR SENTENCIA DE LA SCJN)*» tiene forma de epígrafe o encabezado de lo que sigue, no de texto del artículo; 165: el último párrafo «(DECLARADO INVALIDO POR EXTENSIÓN POR SENTENCIA DE LA SCJN)*» tiene forma de epígrafe o encabezado de lo que sigue, no de texto del artículo; 166: el último párrafo «(DECLARADO INVALIDO POR EXTENSIÓN POR SENTENCIA DE LA SCJN)*» tiene forma de epígrafe o encabezado de lo que sigue, no de texto del artículo (y 1 más)",
+      "fecha": "2026-12-04",
+      "pdf": {
+        "sha256": "80a6adac4a8ad3da0bd1c1d31102d678b43538d7117fc126fc32a57d559c2d33",
+        "bytes": 2686001,
+        "etag": null,
+        "last_modified": null
+      },
+      "extractor": "b2cf5f433831dfc0"
     },
     {
       "clave": "veracruz/ley-de-educacion",
