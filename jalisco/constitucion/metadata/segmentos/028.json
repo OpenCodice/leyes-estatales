@@ -48,7 +48,7 @@
       "apartado": "",
       "fraccion": "",
       "ruta": "Artículo 28º › Fracción IV",
-      "texto": "IV. Los ayuntamientos, en asuntos de competencia municipal; y"
+      "texto": "IV. Los ayuntamientos, en asuntos de competencia municipal;"
     },
     {
       "id": "028.V",
@@ -57,7 +57,16 @@
       "apartado": "",
       "fraccion": "",
       "ruta": "Artículo 28º › Fracción V",
-      "texto": "V. Los ciudadanos inscritos en la lista nominal de electores en el Estado, en los términos que exija esta Constitución y la ley de la materia.\n\nDichas iniciativas deberán ser dictaminadas en los términos que establezca la ley en la materia."
+      "texto": "V. Los organismos constitucionales autónomos estatales establecidos en esta Constitución, en asuntos de su competencia; y"
+    },
+    {
+      "id": "028.VI",
+      "tipo": "fraccion",
+      "marca": "VI",
+      "apartado": "",
+      "fraccion": "",
+      "ruta": "Artículo 28º › Fracción VI",
+      "texto": "VI. Los ciudadanos inscritos en la lista nominal de electores en el Estado, en los términos que exija esta Constitución y la ley de la materia.\n\nDichas iniciativas deberán ser dictaminadas en los términos que establezca la ley en la materia."
     }
   ]
 }
