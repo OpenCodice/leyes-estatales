@@ -1,6 +1,6 @@
 {
   "fuente": "Periódico Oficial del Estado de Jalisco — Congreso del Estado de Jalisco",
-  "version": "2026-10-29",
+  "version": "2026-12-04",
   "articulos": [
     {
       "clave": "001",
@@ -131,8 +131,8 @@
       "etiqueta": "Artículo 9º",
       "titulo": "TÍTULO PRIMERO",
       "capitulo": "CAPÍTULO III",
-      "ultima_reforma": "2026-08-27",
-      "num_reformas": 7,
+      "ultima_reforma": "2026-12-04",
+      "num_reformas": 8,
       "reformas": [
         "1994-07-13",
         "2005-03-26",
@@ -140,7 +140,8 @@
         "2015-12-19",
         "2016-06-16",
         "2025-10-16",
-        "2026-08-27"
+        "2026-08-27",
+        "2026-12-04"
       ],
       "archivo": "articulos/009.md"
     },
@@ -151,11 +152,12 @@
       "etiqueta": "Artículo 10º",
       "titulo": "TÍTULO PRIMERO",
       "capitulo": "CAPÍTULO IV",
-      "ultima_reforma": "2012-08-28",
-      "num_reformas": 2,
+      "ultima_reforma": "2026-12-04",
+      "num_reformas": 3,
       "reformas": [
         "1994-07-13",
-        "2012-08-28"
+        "2012-08-28",
+        "2026-12-04"
       ],
       "archivo": "articulos/010.md"
     },
@@ -185,8 +187,8 @@
       "etiqueta": "Artículo 12º",
       "titulo": "TÍTULO SEGUNDO",
       "capitulo": "CAPÍTULO II",
-      "ultima_reforma": "2026-07-17",
-      "num_reformas": 13,
+      "ultima_reforma": "2026-12-04",
+      "num_reformas": 14,
       "reformas": [
         "1994-07-13",
         "1997-04-28",
@@ -200,7 +202,8 @@
         "2017-06-02",
         "2017-07-18",
         "2020-07-01",
-        "2026-07-17"
+        "2026-07-17",
+        "2026-12-04"
       ],
       "archivo": "articulos/012.md"
     },
@@ -488,14 +491,15 @@
       "etiqueta": "Artículo 28º",
       "titulo": "TÍTULO CUARTO",
       "capitulo": "CAPÍTULO II",
-      "ultima_reforma": "2016-06-16",
-      "num_reformas": 5,
+      "ultima_reforma": "2026-12-04",
+      "num_reformas": 6,
       "reformas": [
         "1994-07-13",
         "1997-04-28",
         "1999-01-14",
         "2008-07-24",
-        "2016-06-16"
+        "2016-06-16",
+        "2026-12-04"
       ],
       "archivo": "articulos/028.md"
     },
