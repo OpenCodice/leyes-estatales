@@ -1988,14 +1988,14 @@
       "url": "https://www.legisver.gob.mx/leyes/LeyesPDF/CCIVIL08102025SCJN.pdf",
       "estado": "excluida",
       "motivo": "La revisión completa contra el PDF encontró defectos de extracción: 005: los artículos 5° A, 5° B y 5° C (rótulos «ARTICULO 5° A/B/C», con sus notas ADICIONADO) quedaron dentro del cuerpo del artículo 5; son artículos propios del PDF y no tienen archivo; 077: la nota «(G.O. 28 DE SEPTIEMBRE DE 2010)» que el PDF pone justo antes del rótulo del artículo 78 quedó como último párrafo del 77 (sin cursiva) y falta en el 78; 688: la nota «DEROGADO, G.O. 7 DE OCTUBRE DE 2010)» que el PDF pone justo antes del rótulo del artículo 689 quedó como último párrafo del 688 y falta en el 689; 1547: la nota «(F. DE. E., G.O. 15 DE SEPTIEMBRE DE 1932)» quedó como último párrafo sin cursiva (no reconocida como nota de reforma), presentada como texto de la ley; 2210: absorbió al artículo siguiente: el PDF trae «ARTICULO 2711» (rótulo, probable errata por 2211) con «Los hijos sujetos a la patria potestad…» y quedó como párrafo «ARTICULO 2711» dentro del 2210; falta (y 1 más) Sin arreglo automático tras 3 intentos: se reintenta cuando cambie su PDF.",
-      "fecha": "2026-12-05",
+      "fecha": "2026-12-08",
       "pdf": {
         "sha256": "b91b1668764e7e3511d9c67c6986fd62d8c5fc8c8aa1b5ce6d87951355c77fe1",
         "bytes": 3447897,
         "etag": null,
         "last_modified": null
       },
-      "extractor": "a470b1a956a2c515",
+      "extractor": "ed7f32961f259d7a",
       "reparacion": {
         "intentos": 3,
         "agotada": true
@@ -2012,14 +2012,14 @@
       "url": "https://www.legisver.gob.mx/leyes/LeyesPDF/CDERECHOS09052025.pdf",
       "estado": "excluida",
       "motivo": "La revisión completa contra el PDF encontró defectos de extracción: 013: Art. 13 (págs. 5-17) trae múltiples defectos de maquetación: el inciso II.a.11 y el 12 (que el PDF pone tras el salto de página) quedaron unidos en un solo párrafo («11. Fraccionamiento de cementerios; 015: II. (cursos de formación inicial) quedó con el importe fuera de lugar y texto revuelto («…Secretaría de Seguridad 1.5904 UMA por hora de Pública: duración»); en B.I el importe queda en medio de la ora; 016: párrafo partido a media oración: «…que obren en los» / «1.0602 UMA expedientes administrativos, por hoja:»; 018: fracciones unidas en un solo párrafo: «3. Educación superior: 127.2327 UMA 4. Capacitación para el trabajo: 106.0273 UMA»; 019: importes desordenados dentro del texto («…artículo 55 de la Ley de Prevención y 30.0000 UMA gestión integral…»); las notas «(ADICIONADO, G.O. 17 DE SEPTIEMBRE DE 2020) 40.0000 UMA e) Registro…» y «(AD (y 24 más) Sin arreglo automático tras 3 intentos: se reintenta cuando cambie su PDF.",
-      "fecha": "2026-12-05",
+      "fecha": "2026-12-08",
       "pdf": {
         "sha256": "eafe5441b1ef8b5807f78bff78f473872d63938ef2569e740b417ea9798a76f7",
         "bytes": 2600659,
         "etag": null,
         "last_modified": null
       },
-      "extractor": "a470b1a956a2c515",
+      "extractor": "ed7f32961f259d7a",
       "reparacion": {
         "intentos": 3,
         "agotada": true
@@ -2043,8 +2043,8 @@
         "etag": null,
         "last_modified": null
       },
-      "extractor": "a470b1a956a2c515",
-      "extractor_sha": "1537ee2880018847396625edf4abbf8369ff756a",
+      "extractor": "ed7f32961f259d7a",
+      "extractor_sha": "426cd263b625a94a8d2a455d4eb1d6022c706e9a",
       "alta": {
         "fecha": "2026-12-04",
         "via": "limpia"
@@ -2061,14 +2061,14 @@
       "url": "https://www.legisver.gob.mx/leyes/LeyesPDF/CPROCEDIMIENTOSCIVILES03072020F.pdf",
       "estado": "excluida",
       "motivo": "La revisión completa contra el PDF encontró defectos de extracción: 542-l: el art. 542-LL (pág. 119, «Contra la resolución que se dicte, procederá la apelación en ambos efectos.») no tiene archivo propio: su nota «(ADICIONADO, G.O. 31 DE MARZO DE 1988)», el rótulo «ARTICULO  Sin arreglo automático tras 3 intentos: se reintenta cuando cambie su PDF.",
-      "fecha": "2026-12-05",
+      "fecha": "2026-12-08",
       "pdf": {
         "sha256": "730fd1e4af1ec177cc70f373a207f1199fe75b361fa83e596a77a54e38a0e681",
         "bytes": 2015932,
         "etag": null,
         "last_modified": null
       },
-      "extractor": "a470b1a956a2c515",
+      "extractor": "ed7f32961f259d7a",
       "reparacion": {
         "intentos": 3,
         "agotada": true
@@ -2092,8 +2092,8 @@
         "etag": null,
         "last_modified": null
       },
-      "extractor": "a470b1a956a2c515",
-      "extractor_sha": "1537ee2880018847396625edf4abbf8369ff756a",
+      "extractor": "ed7f32961f259d7a",
+      "extractor_sha": "426cd263b625a94a8d2a455d4eb1d6022c706e9a",
       "alta": {
         "fecha": "2026-12-04",
         "via": "limpia"
@@ -2110,14 +2110,14 @@
       "url": "https://www.legisver.gob.mx/leyes/LeyesPDF/CODIGOFINANCIEROPARAELEDODEVERACRUZ05112026.pdf",
       "estado": "excluida",
       "motivo": "La revisión completa contra el PDF encontró defectos de extracción: 009-bis: en el primer párrafo quedó la palabra suelta «Página» dentro de la frase «emitida por el Página Servicio de Administración Tributaria»; no es texto de la ley (palabra de página colada en el renglón de Sin arreglo automático tras 3 intentos: se reintenta cuando cambie su PDF.",
-      "fecha": "2026-12-05",
+      "fecha": "2026-12-08",
       "pdf": {
         "sha256": "12c1787c181824cb9a70c0dc0d99583ac454033d9679cfb4ddc0bf4e8a727831",
         "bytes": 1811581,
         "etag": null,
         "last_modified": null
       },
-      "extractor": "a470b1a956a2c515",
+      "extractor": "ed7f32961f259d7a",
       "reparacion": {
         "intentos": 3,
         "agotada": true
@@ -2141,8 +2141,8 @@
         "etag": null,
         "last_modified": null
       },
-      "extractor": "a470b1a956a2c515",
-      "extractor_sha": "1537ee2880018847396625edf4abbf8369ff756a",
+      "extractor": "ed7f32961f259d7a",
+      "extractor_sha": "426cd263b625a94a8d2a455d4eb1d6022c706e9a",
       "alta": {
         "fecha": "2026-12-04",
         "via": "limpia"
@@ -2166,8 +2166,8 @@
         "etag": null,
         "last_modified": null
       },
-      "extractor": "a470b1a956a2c515",
-      "extractor_sha": "1537ee2880018847396625edf4abbf8369ff756a",
+      "extractor": "ed7f32961f259d7a",
+      "extractor_sha": "426cd263b625a94a8d2a455d4eb1d6022c706e9a",
       "alta": {
         "fecha": "2026-12-05",
         "via": "limpia"
