@@ -42,8 +42,8 @@
         "etag": "\"1fa4ac-65721cb8ad0cf\"",
         "last_modified": "Tue, 21 Jul 2026 16:48:40 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "revision_pendiente": {
         "fecha": "2026-11-18",
         "motivo": "La revisión completa contra el PDF encontró defectos de extracción: 111: la palabra «Derogado», que en el PDF está en renglón propio como anotación tras el primer párrafo, quedó pegada al final de ese párrafo («…denominado Dirección Distrital. Derogado») como si fuera text Sin arreglo automático tras 3 intentos: se reintenta cuando cambie su PDF.",
@@ -91,8 +91,8 @@
         "etag": "\"1bb87f-65ca0c2fe416f\"",
         "last_modified": "Tue, 29 Sep 2026 15:23:16 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "revision_pendiente": {
         "fecha": "2026-11-18",
         "motivo": "La revisión completa contra el PDF encontró defectos de extracción: 135-ter: absorbió al artículo siguiente: al final quedó «(SIC) 135 QUÁTER.- Este delito se considerará tentativa de feminicidio, cuando las lesiones cometidas contra la mujer provoquen:» con sus fracciones I y; 148-ter: la nota «Capitulo Adicionado G.O. CDMX 23/08/24» (pág. 53), que anota el encabezado del Capítulo VII «Transfeminicidio», quedó como último párrafo del artículo; 148-quater: el texto empieza con «– Se deroga.»: el guion es del separador del rótulo del PDF («Artículo 148.- Quáter. – Se deroga.») y quedó dentro del párrafo; 182: la última línea del encabezado del Título Sexto («CAPACIDAD DE RESISTIR LA CONDUCTA.», pág. 66) quedó como último párrafo del artículo; 209-ter: el primer párrafo empieza con «– Al que, mediante violencia…»: el guion es del separador del rótulo del PDF («ARTÍCULO 209 TER. – Al que…») y quedó en el texto (y 1 más) Sin arreglo automático tras 3 intentos: se reintenta cuando cambie su PDF.",
@@ -128,8 +128,8 @@
         "etag": "\"a3fa2-65a0b19d1b3cf\"",
         "last_modified": "Thu, 27 Aug 2026 17:59:44 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-17",
         "via": "limpia"
@@ -153,8 +153,8 @@
         "etag": "\"c87ff-65ca0ee08df0f\"",
         "last_modified": "Tue, 29 Sep 2026 15:35:18 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-17",
         "via": "limpia"
@@ -178,8 +178,8 @@
         "etag": "\"ab50e-65c93e15cd5cf\"",
         "last_modified": "Tue, 29 Sep 2026 00:01:11 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-17",
         "via": "limpia"
@@ -203,8 +203,8 @@
         "etag": "\"b67fc-6573b9fabc58f\"",
         "last_modified": "Wed, 22 Jul 2026 23:37:33 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-17",
         "via": "limpia"
@@ -396,8 +396,8 @@
         "etag": "\"530f961715bf7058daed177b527263de\"",
         "last_modified": "Fri, 15 May 2026 22:29:07 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-20",
         "via": "limpia"
@@ -421,8 +421,8 @@
         "etag": "\"450a7552cd0a5834e821a9db3d204c4a\"",
         "last_modified": "Tue, 13 Aug 2024 02:05:34 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-19",
         "via": "limpia"
@@ -446,8 +446,8 @@
         "etag": "\"a065de0ad8cb85b64d80156250330b04\"",
         "last_modified": "Mon, 09 Nov 2026 18:19:19 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-20",
         "via": "limpia"
@@ -471,8 +471,8 @@
         "etag": "\"00e35c77c9e75ebff22aa4e4ae89f1d2\"",
         "last_modified": "Thu, 16 Apr 2026 16:17:54 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-19",
         "via": "limpia"
@@ -496,8 +496,8 @@
         "etag": "\"cbf8037a01775c474430eea9f587773e\"",
         "last_modified": "Thu, 20 Aug 2026 18:20:59 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-20",
         "via": "limpia"
@@ -521,8 +521,8 @@
         "etag": "\"8dba5a7239afede682a47bdebe43e504\"",
         "last_modified": "Thu, 23 Apr 2026 22:40:22 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-19",
         "via": "limpia"
@@ -546,8 +546,8 @@
         "etag": "\"e6e0d6ca6d334d2048dbc391dd346655\"",
         "last_modified": "Fri, 15 Aug 2025 17:40:09 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-20",
         "via": "limpia"
@@ -595,8 +595,8 @@
         "etag": "\"22f1a8fb07addc3be3bc7e80c6d16db8\"",
         "last_modified": "Wed, 30 Apr 2025 17:23:11 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-19",
         "via": "limpia"
@@ -620,8 +620,8 @@
         "etag": "\"2b0aa81ffd2de47004446415bc2a7972\"",
         "last_modified": "Thu, 04 Jun 2026 17:22:49 GMT"
       },
-      "extractor": "ed7f32961f259d7a",
-      "extractor_sha": "426cd263b625a94a8d2a455d4eb1d6022c706e9a",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-20",
         "via": "limpia"
@@ -645,8 +645,8 @@
         "etag": "\"c99ca70ab10faa60c2b55b804ce7df27\"",
         "last_modified": "Fri, 15 Dec 2023 15:50:33 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-19",
         "via": "limpia"
@@ -670,8 +670,8 @@
         "etag": "\"cbe6b3e41621fd3a7ea43bbe636b8488\"",
         "last_modified": "Mon, 23 Nov 2026 16:22:19 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-12-05",
         "via": "limpia"
@@ -695,8 +695,8 @@
         "etag": "\"e19698f214dd1:0\"",
         "last_modified": "Wed, 24 Jun 2026 21:36:47 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -720,8 +720,8 @@
         "etag": "\"741be056bc7bdd1:0\"",
         "last_modified": "Tue, 24 Nov 2026 02:34:33 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-17",
         "via": "limpia"
@@ -769,8 +769,8 @@
         "etag": "\"111c8cb6a51dd1:0\"",
         "last_modified": "Wed, 30 Sep 2026 18:37:14 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-17",
         "via": "limpia"
@@ -818,8 +818,8 @@
         "etag": "\"3492c066904cdd1:0\"",
         "last_modified": "Fri, 25 Sep 2026 01:51:37 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-17",
         "via": "limpia"
@@ -843,8 +843,8 @@
         "etag": "\"c1dc9f802e5cdd1:0\"",
         "last_modified": "Wed, 14 Oct 2026 22:51:08 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -868,8 +868,8 @@
         "etag": "\"b06e77e7884cdd1:0\"",
         "last_modified": "Fri, 25 Sep 2026 00:57:57 GMT"
       },
-      "extractor": "ed7f32961f259d7a",
-      "extractor_sha": "426cd263b625a94a8d2a455d4eb1d6022c706e9a",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-17",
         "via": "limpia"
@@ -905,8 +905,8 @@
         "etag": "\"2760b-62f2745448ab2\"",
         "last_modified": "Thu, 27 Feb 2025 22:32:52 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -954,8 +954,8 @@
         "etag": "\"85222-5f2a45def9cfb\"",
         "last_modified": "Thu, 19 Jan 2023 21:10:48 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -979,8 +979,8 @@
         "etag": "\"12aaa9-660aa7bac9b97\"",
         "last_modified": "Fri, 20 Nov 2026 00:39:55 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -1004,8 +1004,8 @@
         "etag": "\"52d2e-5ff9ae31d35ba\"",
         "last_modified": "Mon, 03 Jul 2023 20:19:43 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -1029,8 +1029,8 @@
         "etag": "\"10b255-64cb86823cd6b\"",
         "last_modified": "Wed, 11 Mar 2026 04:52:45 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-20",
         "via": "limpia"
@@ -1054,8 +1054,8 @@
         "etag": "\"42031-5d4b1836e737a\"",
         "last_modified": "Mon, 03 Jan 2022 18:16:02 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -1079,8 +1079,8 @@
         "etag": "\"819f3-6435aab2caed8\"",
         "last_modified": "Wed, 12 Nov 2025 00:15:58 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-20",
         "via": "limpia"
@@ -1128,8 +1128,8 @@
         "etag": "\"fa42-5c0e5d0b76764\"",
         "last_modified": "Mon, 26 Apr 2021 20:16:05 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -1153,8 +1153,8 @@
         "etag": "\"7edc3-65d2d3a103c6a\"",
         "last_modified": "Tue, 06 Oct 2026 14:58:09 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -1178,8 +1178,8 @@
         "etag": "\"6ad3e-660aa831342da\"",
         "last_modified": "Fri, 20 Nov 2026 00:42:00 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-20",
         "via": "limpia"
@@ -1203,8 +1203,8 @@
         "etag": "\"5f0f0-65ab557652484\"",
         "last_modified": "Sat, 05 Sep 2026 05:06:02 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -1228,8 +1228,8 @@
         "etag": "\"2ba14-62f26d36c7f78\"",
         "last_modified": "Thu, 27 Feb 2025 22:01:02 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -1253,8 +1253,8 @@
         "etag": "\"a3f45-65d2d4348484e\"",
         "last_modified": "Tue, 06 Oct 2026 15:00:43 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -1278,8 +1278,8 @@
         "etag": "\"a89c0-65ab55c050aa6\"",
         "last_modified": "Sat, 05 Sep 2026 05:07:19 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -1303,8 +1303,8 @@
         "etag": "\"edfc6-5dd808613617d\"",
         "last_modified": "Mon, 25 Apr 2022 20:35:58 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -1328,8 +1328,8 @@
         "etag": "\"46699-62cb5756b26ee\"",
         "last_modified": "Mon, 27 Jan 2025 19:55:30 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -1353,8 +1353,8 @@
         "etag": "\"19bb0-6557a65af3bfa\"",
         "last_modified": "Tue, 30 Jun 2026 15:40:40 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -1378,8 +1378,8 @@
         "etag": "\"ff06c-5fcf48b76132e\"",
         "last_modified": "Wed, 31 May 2023 03:02:05 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -1403,8 +1403,8 @@
         "etag": "\"4312e-5cd9ce6142b87\"",
         "last_modified": "Tue, 05 Oct 2021 15:44:02 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -1452,8 +1452,8 @@
         "etag": "\"634d6-5dfdbe16e545c\"",
         "last_modified": "Wed, 25 May 2022 20:25:56 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -1477,8 +1477,8 @@
         "etag": "\"6f779-653c6d4c6ae61\"",
         "last_modified": "Tue, 09 Jun 2026 00:01:38 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -1506,7 +1506,7 @@
       "indice": "https://ojp.puebla.gob.mx/legislacion-del-estado/itemlist/search?searchword=C%C3%B3digo+de+Instituciones+y+Procesos+Electorales",
       "url": "https://ojp.puebla.gob.mx/media/k2/attachments/Codigo_de_Instituciones_y_Procesos_Electorales_del_Estado_de_Puebla_T5_11042025.pdf",
       "estado": "excluida",
-      "motivo": "La revisión completa contra el PDF encontró defectos de extracción: 001: sus notas 5-9 no están en él (quedaron en otro artículo); además notas de pie a media del cuerpo; 002: notas de pie de página ajenas (5-9) coladas en el artículo: son de la página/artículo vecino; sus notas 18-20 no están en él (quedaron en otro artículo); además notas de pie a media del cuerpo; 003: sus notas 2-21 no están en él (quedaron en otro artículo); 004: notas de pie de página ajenas (18-21) coladas en el artículo: son de la página/artículo vecino; sus notas 14 no están en él (quedaron en otro artículo); 007: sus notas 22-23 no están en él (quedaron en otro artículo) (y 261 más)",
+      "motivo": "El filtro de forma, previo a la revisión completa contra el PDF, encontró defectos de extracción: 336: párrafo partido a media oración: «…a, se atenderá al procedimiento establecido en este artículo» / «(fin del artículo)»",
       "fecha": "2026-12-09",
       "pdf": {
         "sha256": "d80b108b69c548fef36ebba7bf8808e2f140c9fed795efddf0ea03bd48226870",
@@ -1514,7 +1514,7 @@
         "etag": null,
         "last_modified": "Tue, 15 Apr 2025 15:30:04 GMT"
       },
-      "extractor": "6be5bb93884dcf99"
+      "extractor": "4fbddabb31cc2448"
     },
     {
       "clave": "puebla/codigo-de-justicia-para-adolescentes",
@@ -1526,7 +1526,7 @@
       "indice": "https://ojp.puebla.gob.mx/legislacion-del-estado/itemlist/search?searchword=C%C3%B3digo+de+Justicia+para+Adolescentes",
       "url": "https://ojp.puebla.gob.mx/media/k2/attachments/Codigo_de_Justicia_para_Adolescentes_del_Estado_Libre_y_Soberano_de_Puebla_17062011.pdf",
       "estado": "excluida",
-      "motivo": "La revisión completa contra el PDF encontró defectos de extracción: 003: notas al pie del PDF (nº 1,2,3,4,5,6) metidas como párrafos en cursiva dentro del cuerpo, no como nota del artículo/fracción que las lleva; marca numérica de nota al pie pegada al final de renglón/fra; 006: notas al pie del PDF (nº 7,8,9) metidas como párrafos en cursiva dentro del cuerpo, no como nota del artículo/fracción que las lleva; 018: notas al pie del PDF (nº 10) metidas como párrafos en cursiva dentro del cuerpo, no como nota del artículo/fracción que las lleva; marca numérica de nota al pie pegada al final de renglón/fracción (p.; 028: marca numérica de nota al pie pegada al final de renglón/fracción (p. ej. «;1»); 029: notas al pie del PDF (nº 11,12,13,14) metidas como párrafos en cursiva dentro del cuerpo, no como nota del artículo/fracción que las lleva (y 88 más)",
+      "motivo": "La revisión completa contra el PDF encontró defectos de extracción: 029: párrafo partido a media oración en el salto de página: «…Constitución Política de los Estados Unidos» / «Mexicanos, la particular del Estado…» quedaron como dos párrafos; 031: falta la nota al pie 15 («Artículo reformado…», 04/feb/2011) que el PDF marca en el rótulo del artículo; el archivo no la trae; 034: falta la nota al pie 16 («Artículo reformado…», 17/jun/2011) que el PDF marca en el rótulo del artículo; el archivo no la trae; 035: la nota 16 («Artículo reformado el 17/jun/2011») es del art. 34 («Artículo 34.16») y quedó dentro del art. 35, después de la fracción IV; 106: la marca de nota al pie quedó pegada al texto: «VIII36.- Argumentos…»; y la nota 36 («Fracción reformada el 25/mar/2009») no está en este artículo (quedó en el art. 108) (y 18 más)",
       "fecha": "2026-12-09",
       "pdf": {
         "sha256": "da39ca589f09a6ead2751b79976bdc257d21f4ddbb9bc1f11aa9a5c6ce830a0c",
@@ -1534,7 +1534,7 @@
         "etag": null,
         "last_modified": "Mon, 08 Nov 2021 20:39:00 GMT"
       },
-      "extractor": "6be5bb93884dcf99"
+      "extractor": "4fbddabb31cc2448"
     },
     {
       "clave": "puebla/codigo-de-procedimientos-civiles",
@@ -1546,7 +1546,7 @@
       "indice": "https://ojp.puebla.gob.mx/legislacion-del-estado/itemlist/search?searchword=C%C3%B3digo+de+Procedimientos+Civiles",
       "url": "https://ojp.puebla.gob.mx/media/k2/attachments/Codigo_de_Procedimientos_Civiles-_para_el_Estado_Libre_y_Soberano_de_Puebla_29122017.pdf",
       "estado": "excluida",
-      "motivo": "La revisión completa contra el PDF encontró defectos de extracción: 002: faltan las notas al pie 2 y 3 (marcadores en los párrafos 5 y 6); quedaron dentro del art. 5; 005: las notas al pie 2 y 3 (_2/_3 Párrafo reformado_) son del art. 2 y quedaron en medio del cuerpo del art. 5; 019: faltan las notas al pie 7 (fracción IV) y 8 (párrafo reformado 04/ene/2010); quedaron en el art. 22; 021: falta la nota al pie 9 (Párrafo reformado 29/dic/2017); quedó en el art. 22; 022: las notas al pie 7, 8 y 9 son de los arts. 19 y 21 y quedaron al inicio del cuerpo del art. 22 (y 116 más)",
+      "motivo": "El filtro de forma, previo a la revisión completa contra el PDF, encontró defectos de extracción: 728: párrafo suelto «;», sin el texto de su fracción",
       "fecha": "2026-12-09",
       "pdf": {
         "sha256": "4d39ec3f4fc01124df6cc0a913b47479e79165d8c40a9493a0ab8a5672bfa99c",
@@ -1554,7 +1554,7 @@
         "etag": null,
         "last_modified": "Mon, 08 Nov 2021 20:41:05 GMT"
       },
-      "extractor": "6be5bb93884dcf99"
+      "extractor": "4fbddabb31cc2448"
     },
     {
       "clave": "puebla/codigo-fiscal",
@@ -1566,7 +1566,7 @@
       "indice": "https://ojp.puebla.gob.mx/legislacion-del-estado/itemlist/search?searchword=C%C3%B3digo+Fiscal+del+Estado",
       "url": "https://ojp.puebla.gob.mx/media/k2/attachments/Codigo_Fiscal_del_Estado_de_Puebla_T6_31072025.pdf",
       "estado": "excluida",
-      "motivo": "La revisión completa contra el PDF encontró defectos de extracción: 022: la nota al pie 77 («El decreto publicado el 3 de diciembre de 1991 adicionó los incisos c) y d)…») quedó como párrafo de la ley, sin cursiva: pie de página no reconocido; 024: la nota al pie 111 («El 31 de diciembre de 2007 fue reformado el acápite de la fracción X.») quedó como párrafo de la ley, sin cursiva; 034: la nota al pie 161 («161 Párrafo el 6/dic/2019.») quedó como párrafo del artículo, sin cursiva, entre la última nota y el párrafo «A quien realice el pago…»; 041: las notas al pie 225 y 226 («La fracción VIII fue derogada…», «La fracción IX fue derogada por decreto…») quedaron como párrafos de la ley, sin cursiva; 057: las notas al pie 361 y 363 («Por decreto de 29 de diciembre de 1995 se derogó el texto: …») quedaron como párrafos de la ley sin cursiva; la 363 queda pegada a la fracción VI (y 5 más)",
+      "motivo": "La revisión completa contra el PDF encontró defectos de extracción: 008-a: falta su nota 22 («Artículo adicionado el 6/dic/2019»): el PDF la pone al pie de la pág. 24 con la referencia pegada al rótulo «Artículo 8-A22», pero quedó en el art. 9; 009: la nota 22 («Artículo adicionado el 6/dic/2019.»), que es del art. 8-A, quedó dentro del cuerpo del art. 9, entre las fracciones III y IV; 013: la referencia «30» quedó en el texto de la fracción II («…Finanzas y Administración; 30») y su nota 30 quedó desplazada después del numeral 3.4 en lugar de tras la fracción II; 013-a: falta su nota 42 («Artículo adicionado…», rótulo «Artículo 13-A42»): quedó en el art. 15; 015: contiene la nota 42, que es del art. 13-A (y 50 más)",
       "fecha": "2026-12-09",
       "pdf": {
         "sha256": "e7232b71e63c2a996ffdac8dbf8e508362fe4cd7d887cd0efb8669801f16e061",
@@ -1574,7 +1574,7 @@
         "etag": null,
         "last_modified": "Fri, 01 Aug 2025 17:39:53 GMT"
       },
-      "extractor": "6be5bb93884dcf99"
+      "extractor": "4fbddabb31cc2448"
     },
     {
       "clave": "puebla/codigo-fiscal-municipal",
@@ -1586,7 +1586,7 @@
       "indice": "https://ojp.puebla.gob.mx/legislacion-del-estado/itemlist/search?searchword=C%C3%B3digo+Fiscal+Municipal",
       "url": "https://ojp.puebla.gob.mx/media/k2/attachments/Codigo_Fiscal_Municipal_del_Estado_de_Puebla_16012017.pdf",
       "estado": "excluida",
-      "motivo": "La revisión completa contra el PDF encontró defectos de extracción: 019: el pie de nota «1 Fracción reformada el 29/dic/2006» quedó como marcador «1» pegado en medio del párrafo 2 («…Presidente Municipal 1 Tampoco se contarán…»), uniendo dos párrafos del PDF; 021: el pie «1 Fracción reformada el 29/dic/2006» de la página se coló como párrafo en cursiva entre el encabezado de la fracción I y el cuerpo; el pie no es texto de la ley; 033: el pie «2 Fracción reformada el 29/dic/2006» se coló como último párrafo del artículo; 075: pies de nota «3 Fracción reformada el 16/ene/2017», «4 …», «5 Artículo reformado el 16/ene/2017» colados como párrafos en cursiva; 080: pies de nota «6», «7», «8 Artículo reformado el 16/ene/2017» colados como párrafos en cursiva (y 3 más)",
+      "motivo": "La revisión completa contra el PDF encontró defectos de extracción: 019: el pie de página «1 Fracción reformada el 29/dic/2006» (texto del pie de la pág. 14, con su número) quedó como párrafo en cursiva «_1 Fracción reformada el 29/dic/2006_» en medio del artículo, entre e; 033: el pie de página «2 Fracción reformada el 29/dic/2006» (al pie de la pág. 22, a media lectura del artículo) quedó como último párrafo en cursiva del artículo, con su número, y fuera del lugar donde ap; 072: pies «3 Fracción reformada el 16/ene/2017.» y «4 Fracción reformada el 16/ene/2017.» (pie de la pág. 40) colados como párrafos en cursiva tras las fracciones I y II; el marcador volado se perdió del t; 074: pie «5 Artículo reformado el 16/ene/2017.» colado como último párrafo en cursiva; 076: pie «6 Artículo reformado el 16/ene/2017.» colado como último párrafo en cursiva (y 5 más)",
       "fecha": "2026-12-09",
       "pdf": {
         "sha256": "2a8b3b97e97c093d74ce17d85288f5cc8be589e5fb43cf5680e4667a8efbd522",
@@ -1594,7 +1594,7 @@
         "etag": null,
         "last_modified": "Mon, 08 Nov 2021 20:52:23 GMT"
       },
-      "extractor": "6be5bb93884dcf99"
+      "extractor": "4fbddabb31cc2448"
     },
     {
       "clave": "puebla/codigo-penal",
@@ -1642,7 +1642,7 @@
       "indice": "https://ojp.puebla.gob.mx/legislacion-del-estado/itemlist/search?searchword=Ley+Org%C3%A1nica+de+la+Administraci%C3%B3n+P%C3%BAblica",
       "url": "https://ojp.puebla.gob.mx/media/k2/attachments/Ley_Org%C3%A1nica_de_la_Administraci%C3%B3n_P%C3%BAblica_del_Estado_de_Puebla_28102026_PDF.pdf",
       "estado": "excluida",
-      "motivo": "La revisión completa contra el PDF encontró defectos de extracción: 031: llamadas de nota al pie «1» y «2» pegadas al texto de las fracciones XII y XVII («…EDUCACIÓN PÚBLICA; 1», «…MUJERES. 2») y las notas de pie de página «_1 Fracción reformada…_», «_2 …_» quedaron como p; 032: notas de pie de página «_3 Fracción derogada el 28/jul/2026._» y «_4 …_» quedaron como párrafos en medio del artículo, partiendo la lista entre las fracciones XXXVI y XXXVII; 033: llamada de nota «5» pegada a la fracción LXXVII («Se deroga; 5») y la nota de pie de página «_5 Fracción derogada el 14/mar/2025._» quedó como último párrafo del artículo; 034: llamadas de nota 6, 7, 8 y 10 pegadas al texto de las fracciones («…aplicables; 6», «equitativos;7», «correspondiente;8», «aplicables. 10»; en la XLV la «9» fue absorbida), y las notas de pie de págin; 035: las notas de pie de página «_9_» y «_10_» (que anotan las fracciones XLV y XLVI del art. 34) quedaron como primeros párrafos del art. 35; además hay llamadas pegadas al texto (11, 12, 13) y pies de pá (y 10 más)",
+      "motivo": "La revisión completa contra el PDF encontró defectos de extracción: 031: notas de pie de página numeradas («_1, 2 Fracción …_») quedaron como párrafos sueltos dentro del artículo, partiendo la lista de fracciones; no son texto de la ley; 032: notas de pie de página numeradas («_3, 4 Fracción …_») quedaron como párrafos sueltos dentro del artículo, partiendo la lista de fracciones; no son texto de la ley; 033: notas de pie de página numeradas («_5 Fracción …_») quedaron como párrafos sueltos dentro del artículo, partiendo la lista de fracciones; no son texto de la ley; 034: notas de pie de página numeradas («_6 a 10 Fracción …_») quedaron como párrafos sueltos dentro del artículo, partiendo la lista de fracciones; no son texto de la ley; 035: notas de pie de página numeradas («_11 a 13 Fracción …_») quedaron como párrafos sueltos dentro del artículo, partiendo la lista de fracciones; no son texto de la ley (y 8 más)",
       "fecha": "2026-12-09",
       "pdf": {
         "sha256": "3a51f21842e2183c7bc614496531f1e5ba90fbdc79bf3990e772c87e49eabd30",
@@ -1650,7 +1650,7 @@
         "etag": null,
         "last_modified": "Thu, 29 Oct 2026 17:04:42 GMT"
       },
-      "extractor": "6be5bb93884dcf99"
+      "extractor": "4fbddabb31cc2448"
     },
     {
       "clave": "puebla/ley-organica-del-poder-judicial",
@@ -1670,8 +1670,8 @@
         "etag": null,
         "last_modified": "Mon, 20 Apr 2026 16:21:25 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-12-09",
         "via": "limpia"
@@ -1687,7 +1687,7 @@
       "indice": "https://ojp.puebla.gob.mx/legislacion-del-estado/itemlist/search?searchword=Ley+Org%C3%A1nica+del+Poder+Legislativo",
       "url": "https://ojp.puebla.gob.mx/media/k2/attachments/Ley_Organica_del_Poder_Legislativo_del_Estado_Libre_y_Soberano_de_Puebla_PDF.pdf",
       "estado": "excluida",
-      "motivo": "El filtro de forma, previo a la revisión completa contra el PDF, encontró defectos de extracción: 212: la nota «132 Denominación reformada el 29/dic/2017.» anota un encabezado de la estructura, no al artículo, y está entre sus párrafos",
+      "motivo": "La revisión completa contra el PDF encontró defectos de extracción: 071: pie de página del PDF sin reconocer como nota de reforma: quedó como párrafo normal (sin cursiva, con su número de pie) dentro del cuerpo: «51 Nota aclaratoria del 08/feb/2012.» entre las fracciones I; 133: pie de página del PDF sin reconocer como nota de reforma: quedó como párrafo normal (sin cursiva, con su número de pie) dentro del cuerpo: «96 Nota aclaratoria del 08/feb/2012 y reformada el 05/mar/20; 199: el pie «112 Reforma de la denominación del capitulo II, 15/abril/2013.» anota el encabezado del Capítulo II, no al artículo, y quedó como párrafo normal al final del artículo; 203: pie de página del PDF sin reconocer como nota de reforma: quedó como párrafo normal (sin cursiva, con su número de pie) dentro del cuerpo: «119 Acápiter reformado el 23/abr/2019.» tras el acápite; 206: pie de página del PDF sin reconocer como nota de reforma: quedó como párrafo normal (sin cursiva, con su número de pie) dentro del cuerpo: «120 Nota aclaratoria del 08/feb/2012.» entre las fracciones  (y 5 más)",
       "fecha": "2026-12-09",
       "pdf": {
         "sha256": "db2abecaf0c3fc903d7e2248b98a5c26b5484f40108997e375e379e2294562ef",
@@ -1695,7 +1695,7 @@
         "etag": null,
         "last_modified": "Thu, 29 Oct 2026 18:15:31 GMT"
       },
-      "extractor": "6be5bb93884dcf99"
+      "extractor": "4fbddabb31cc2448"
     },
     {
       "clave": "puebla/ley-organica-municipal",
@@ -1707,7 +1707,7 @@
       "indice": "https://ojp.puebla.gob.mx/legislacion-del-estado/itemlist/search?searchword=Ley+Org%C3%A1nica+Municipal",
       "url": "https://ojp.puebla.gob.mx/media/k2/attachments/Ley_Organica_Municipal_PDF.pdf",
       "estado": "excluida",
-      "motivo": "La revisión completa contra el PDF encontró defectos de extracción: 041: la nota «3 Artículo adicionado el 07/dic/2012» es del art. 40 Ter (marcador «TER3» en su rótulo) y quedó como último párrafo del 41; 044: las notas 5 y 6 («Artículo adicionado el 18/jul/2022») son de los arts. 43 Bis y 43 Ter, no del 44; quedaron como párrafos del 44; 047: la nota 8 pertenece al art. 46 (marcador «sindicatura.8») y quedó en el 47; 049: la nota 9 pertenece al art. 47 (marcador «sindicatura.9») y quedó en el 49; 051: la nota 10 pertenece al art. 50 (rótulo «5010») y quedó en el 51 (y 31 más)",
+      "motivo": "La revisión completa contra el PDF encontró defectos de extracción: 065: el párrafo del cuerpo es «Derogado 25 Articulo Derogado el 02/oct/2020.»: el número de marcador y el texto de la nota de pie 25 (pág. 47) quedaron pegados al cuerpo en vez de ir como nota en cursiva e",
       "fecha": "2026-12-09",
       "pdf": {
         "sha256": "7a21baecfe2d02e5d019954d82350c26d632b453396b1455edf87f94751a58b4",
@@ -1715,7 +1715,7 @@
         "etag": null,
         "last_modified": "Thu, 29 Oct 2026 18:30:05 GMT"
       },
-      "extractor": "6be5bb93884dcf99"
+      "extractor": "4fbddabb31cc2448"
     },
     {
       "clave": "queretaro/codigo-ambiental",
@@ -1735,8 +1735,8 @@
         "etag": "\"11fa50-639f9262ce875\"",
         "last_modified": "Tue, 15 Jul 2025 15:08:30 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -1808,8 +1808,8 @@
         "etag": "\"11096e-639f9260de6df\"",
         "last_modified": "Tue, 15 Jul 2025 15:08:28 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -1881,8 +1881,8 @@
         "etag": "\"10a0bb-639f92616dfc5\"",
         "last_modified": "Tue, 15 Jul 2025 15:08:28 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -1906,8 +1906,8 @@
         "etag": "\"60de3-639fa4d395d3a\"",
         "last_modified": "Tue, 15 Jul 2025 16:31:00 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -1931,8 +1931,8 @@
         "etag": "\"49ae5-6509c1fd75c83\"",
         "last_modified": "Wed, 29 Apr 2026 16:48:59 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -1980,8 +1980,8 @@
         "etag": "\"39e1a-639fa4ce30f3f\"",
         "last_modified": "Tue, 15 Jul 2025 16:30:54 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -2005,8 +2005,8 @@
         "etag": "\"31503-639fa4ce6a921\"",
         "last_modified": "Tue, 15 Jul 2025 16:30:55 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -2030,8 +2030,8 @@
         "etag": "\"40f77-639fa4cf0da88\"",
         "last_modified": "Tue, 15 Jul 2025 16:30:55 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -2055,8 +2055,8 @@
         "etag": "\"44f12-6509c3d013376\"",
         "last_modified": "Wed, 29 Apr 2026 16:57:08 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -2080,8 +2080,8 @@
         "etag": "\"ccaf1-639fa4d02ad15\"",
         "last_modified": "Tue, 15 Jul 2025 16:30:56 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-17",
         "via": "limpia"
@@ -2105,8 +2105,8 @@
         "etag": "\"a2c5e-639fa4d0acb3a\"",
         "last_modified": "Tue, 15 Jul 2025 16:30:57 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -2154,8 +2154,8 @@
         "etag": "\"52b90-639fa4d1c9dc6\"",
         "last_modified": "Tue, 15 Jul 2025 16:30:58 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-17",
         "via": "limpia"
@@ -2179,8 +2179,8 @@
         "etag": "\"502de-639fa4d2ab730\"",
         "last_modified": "Tue, 15 Jul 2025 16:30:59 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -2276,8 +2276,8 @@
         "etag": null,
         "last_modified": null
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-12-04",
         "via": "limpia"
@@ -2325,8 +2325,8 @@
         "etag": null,
         "last_modified": null
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-12-04",
         "via": "limpia"
@@ -2374,8 +2374,8 @@
         "etag": null,
         "last_modified": null
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-12-04",
         "via": "limpia"
@@ -2399,8 +2399,8 @@
         "etag": null,
         "last_modified": null
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-12-05",
         "via": "limpia"
@@ -2520,8 +2520,8 @@
         "etag": "\"26e730-5e11d1bf88f31\"",
         "last_modified": "Fri, 10 Jun 2022 19:40:23 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-30",
         "via": "limpia"
@@ -2545,8 +2545,8 @@
         "etag": "\"2465f2-61eb53d1c3b78\"",
         "last_modified": "Fri, 02 Aug 2024 15:47:03 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-30",
         "via": "limpia"
@@ -2570,8 +2570,8 @@
         "etag": "\"186864-63b02598b5c75\"",
         "last_modified": "Mon, 28 Jul 2025 19:32:18 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-30",
         "via": "limpia"
@@ -2595,8 +2595,8 @@
         "etag": "\"17434e-60e107b5d1414\"",
         "last_modified": "Wed, 03 Jan 2024 20:30:12 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-25",
         "via": "limpia"
@@ -2620,8 +2620,8 @@
         "etag": "\"25c46d-65e720d30f95b\"",
         "last_modified": "Thu, 22 Oct 2026 18:30:00 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-30",
         "via": "limpia"
@@ -2645,8 +2645,8 @@
         "etag": "\"140e7e-653c0d68ad4d5\"",
         "last_modified": "Mon, 08 Jun 2026 16:52:38 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-12-05",
         "via": "limpia"
@@ -2670,8 +2670,8 @@
         "etag": "\"ff90b-65e720b379b0e\"",
         "last_modified": "Thu, 22 Oct 2026 18:29:27 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-12-04",
         "via": "limpia"
@@ -2719,8 +2719,8 @@
         "etag": "\"ef454-658b3d0fee631\"",
         "last_modified": "Mon, 10 Aug 2026 16:26:29 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-12-01",
         "via": "limpia"
@@ -2768,8 +2768,8 @@
         "etag": "\"c3bc0-64989deb6c638\"",
         "last_modified": "Thu, 29 Jan 2026 17:05:56 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-12-04",
         "via": "limpia"
@@ -2793,8 +2793,8 @@
         "etag": "\"819c7-653c0f504af0e\"",
         "last_modified": "Mon, 08 Jun 2026 17:01:09 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-30",
         "via": "limpia"
@@ -2818,8 +2818,8 @@
         "etag": "\"b6831-60fcaa7c0070b\"",
         "last_modified": "Thu, 25 Jan 2024 20:02:12 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-12-05",
         "via": "limpia"
@@ -2843,8 +2843,8 @@
         "etag": "\"12a5b3-61f09c2dde162\"",
         "last_modified": "Tue, 06 Aug 2024 20:37:24 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-12-05",
         "via": "limpia"
@@ -2868,8 +2868,8 @@
         "etag": "\"1470d2-6560966f7abc6\"",
         "last_modified": "Tue, 07 Jul 2026 18:17:22 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-12-01",
         "via": "limpia"
@@ -2893,8 +2893,8 @@
         "etag": "\"647d6-5aece7a9ecf42\"",
         "last_modified": "Tue, 08 Sep 2020 14:52:07 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-30",
         "via": "limpia"
@@ -2918,8 +2918,8 @@
         "etag": "\"9048e-658b3e6dffcb7\"",
         "last_modified": "Mon, 10 Aug 2026 16:32:36 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-11-30",
         "via": "limpia"
@@ -2943,8 +2943,8 @@
         "etag": "\"89c8f-63ba0fae39dea\"",
         "last_modified": "Tue, 05 Aug 2025 16:47:30 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-12-04",
         "via": "limpia"
@@ -2968,8 +2968,8 @@
         "etag": "\"15b7e1-63fa7e1ddbaf7\"",
         "last_modified": "Thu, 25 Sep 2025 22:42:21 GMT"
       },
-      "extractor": "6be5bb93884dcf99",
-      "extractor_sha": "6e13d5ab27a839dd8acdbc45c6e490e70f9f1129",
+      "extractor": "4fbddabb31cc2448",
+      "extractor_sha": "ba8ea722a9b22cd52e2b3b11f469acf859c52fa1",
       "alta": {
         "fecha": "2026-12-01",
         "via": "limpia"
