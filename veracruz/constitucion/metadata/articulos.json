@@ -1,6 +1,6 @@
 {
   "fuente": "Gaceta Oficial del Estado de Veracruz — H. Congreso del Estado de Veracruz",
-  "version": "2026-11-24",
+  "version": "2026-12-04",
   "articulos": [
     {
       "clave": "001",
@@ -659,13 +659,14 @@
       "etiqueta": "Artículo 43",
       "titulo": "TITULO SEGUNDO",
       "capitulo": "CAPÍTULO III",
-      "ultima_reforma": "2026-07-02",
-      "num_reformas": 4,
+      "ultima_reforma": "2026-12-04",
+      "num_reformas": 5,
       "reformas": [
         "2003-03-18",
         "2025-06-30",
         "2026-05-04",
-        "2026-07-02"
+        "2026-07-02",
+        "2026-12-04"
       ],
       "archivo": "articulos/043.md"
     },
