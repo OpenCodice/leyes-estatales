@@ -1485,6 +1485,219 @@
       }
     },
     {
+      "clave": "puebla/codigo-civil",
+      "etiqueta": "Código Civil para el Estado Libre y Soberano de Puebla",
+      "sigla": "CC Pue",
+      "tipo": "ley",
+      "parser": "articulado",
+      "medio": "Periódico Oficial del Estado de Puebla",
+      "indice": "https://ojp.puebla.gob.mx/legislacion-del-estado/itemlist/search?searchword=C%C3%B3digo+Civil",
+      "estado": "excluida",
+      "motivo": "El texto termina con una sección derogada (el rótulo 'Sección Quinta' y 'Sección derogada') sin artículo después, y el extractor la deja pegada al último artículo.",
+      "fecha": "2026-12-09"
+    },
+    {
+      "clave": "puebla/codigo-de-instituciones-y-procesos-electorales",
+      "etiqueta": "Código de Instituciones y Procesos Electorales del Estado de Puebla",
+      "sigla": "CIPE Pue",
+      "tipo": "ley",
+      "parser": "articulado",
+      "medio": "Periódico Oficial del Estado de Puebla",
+      "indice": "https://ojp.puebla.gob.mx/legislacion-del-estado/itemlist/search?searchword=C%C3%B3digo+de+Instituciones+y+Procesos+Electorales",
+      "url": "https://ojp.puebla.gob.mx/media/k2/attachments/Codigo_de_Instituciones_y_Procesos_Electorales_del_Estado_de_Puebla_T5_11042025.pdf",
+      "estado": "excluida",
+      "motivo": "El filtro de forma, previo a la revisión completa contra el PDF, encontró defectos de extracción: 002: párrafo partido a media oración: «…a libertad de organización, así como el acceso y ejercicio a» / «las prerrogativas, tratándose de precandidaturas, candidatur»; 009: párrafo partido a media oración: «…idos políticos, garantizar y vigilar el libre desarrollo del» / «proceso electoral, el principio de paridad de género en el e»; 011: párrafo partido a media oración: «…n de género, y garantizar la paridad entre hombres y mujeres» / «para tener acceso a cargos de elección popular, así como el »; 015-bis: párrafo partido a media oración: «…sedes diplomáticas o consulares, sino hasta después de haber» / «transcurrido dos años de haberse separado del cargo respecti»; 034: párrafo partido a media oración: «…de cualquier religión o agrupación religiosa e iglesias y de» / «cualquiera de las personas a las que la Ley de la materia y » (y 92 más)",
+      "fecha": "2026-12-09",
+      "pdf": {
+        "sha256": "d80b108b69c548fef36ebba7bf8808e2f140c9fed795efddf0ea03bd48226870",
+        "bytes": 1829288,
+        "etag": null,
+        "last_modified": "Tue, 15 Apr 2025 15:30:04 GMT"
+      },
+      "extractor": "5660f988fbfe5b99"
+    },
+    {
+      "clave": "puebla/codigo-de-justicia-para-adolescentes",
+      "etiqueta": "Código de Justicia para Adolescentes del Estado Libre y Soberano de Puebla",
+      "sigla": "CJA Pue",
+      "tipo": "ley",
+      "parser": "articulado",
+      "medio": "Periódico Oficial del Estado de Puebla",
+      "indice": "https://ojp.puebla.gob.mx/legislacion-del-estado/itemlist/search?searchword=C%C3%B3digo+de+Justicia+para+Adolescentes",
+      "url": "https://ojp.puebla.gob.mx/media/k2/attachments/Codigo_de_Justicia_para_Adolescentes_del_Estado_Libre_y_Soberano_de_Puebla_17062011.pdf",
+      "estado": "excluida",
+      "motivo": "El filtro de forma, previo a la revisión completa contra el PDF, encontró defectos de extracción: 006: párrafo partido a media oración: «… edad penal. Igualmente se aplicarán a quienes sean acusados» / «después de haber cumplido la edad penal, siempre y cuando la»; 029: párrafo partido a media oración: «…utoridades y órganos especializados para adolescentes, deben» / «ejercer sus funciones en estricto apego a los principios rec»; 031: párrafo suelto «15», sin el texto de su fracción; 034: párrafo suelto «16», sin el texto de su fracción; 036: párrafo suelto «20», sin el texto de su fracción (y 201 más)",
+      "fecha": "2026-12-09",
+      "pdf": {
+        "sha256": "da39ca589f09a6ead2751b79976bdc257d21f4ddbb9bc1f11aa9a5c6ce830a0c",
+        "bytes": 974040,
+        "etag": null,
+        "last_modified": "Mon, 08 Nov 2021 20:39:00 GMT"
+      },
+      "extractor": "5660f988fbfe5b99"
+    },
+    {
+      "clave": "puebla/codigo-de-procedimientos-civiles",
+      "etiqueta": "Código de Procedimientos Civiles para el Estado Libre y Soberano de Puebla",
+      "sigla": "CPC Pue",
+      "tipo": "ley",
+      "parser": "articulado",
+      "medio": "Periódico Oficial del Estado de Puebla",
+      "indice": "https://ojp.puebla.gob.mx/legislacion-del-estado/itemlist/search?searchword=C%C3%B3digo+de+Procedimientos+Civiles",
+      "url": "https://ojp.puebla.gob.mx/media/k2/attachments/Codigo_de_Procedimientos_Civiles-_para_el_Estado_Libre_y_Soberano_de_Puebla_29122017.pdf",
+      "estado": "excluida",
+      "motivo": "El filtro de forma, previo a la revisión completa contra el PDF, encontró defectos de extracción: 002: párrafo partido a media oración: «…idad o mayores de setenta años, podrán solicitar la asesoría» / «jurídica gratuita por parte del Estado, quien la proveerá, e»; 022: párrafo partido a media oración: «…vengan, deben expresar el nombre y domicilio del abogado que» / «habrá de patrocinarlas y los datos de registro de su título »; 032: párrafo partido a media oración: «…dios electrónicos de impresión permanente y ser firmadas por» / «quienes las presentan y, en su caso, por el patrono. Si los »; 042: párrafo partido a media oración: «…idad, una vez que ésta tenga conocimiento, con una multa del» / «equivalente a la cantidad de cien a mil veces el valor diari»; 064: párrafo partido a media oración: «…para señalar día y hora en que se verificará la audiencia de» / «conciliación procesal, sin perjuicio de que el término para » (y 6 más)",
+      "fecha": "2026-12-09",
+      "pdf": {
+        "sha256": "4d39ec3f4fc01124df6cc0a913b47479e79165d8c40a9493a0ab8a5672bfa99c",
+        "bytes": 1461782,
+        "etag": null,
+        "last_modified": "Mon, 08 Nov 2021 20:41:05 GMT"
+      },
+      "extractor": "5660f988fbfe5b99"
+    },
+    {
+      "clave": "puebla/codigo-fiscal",
+      "etiqueta": "Código Fiscal del Estado de Puebla",
+      "sigla": "CF Pue",
+      "tipo": "ley",
+      "parser": "articulado",
+      "medio": "Periódico Oficial del Estado de Puebla",
+      "indice": "https://ojp.puebla.gob.mx/legislacion-del-estado/itemlist/search?searchword=C%C3%B3digo+Fiscal+del+Estado",
+      "url": "https://ojp.puebla.gob.mx/media/k2/attachments/Codigo_Fiscal_del_Estado_de_Puebla_T6_31072025.pdf",
+      "estado": "excluida",
+      "motivo": "El filtro de forma, previo a la revisión completa contra el PDF, encontró defectos de extracción: 002: párrafo partido a media oración: «… así como de los financiamientos que obtenga el Gobierno del» / «Estado y los que deriven de los programas especiales que ins»; 008: el artículo absorbió a otro: su cuerpo contiene el rótulo «Artículo 8-A22 Para efectos de la aplicac…»; 008: párrafo partido a media oración: «…ando se destinen a un fin específico, se hará a través de la» / «Secretaría de Planeación, Finanzas y Administración o por la»; 018: párrafo partido a media oración: «…ito cuya preferencia se invoque, deberá comprobarse en forma» / «fehaciente al hacerse valer el recurso de revocación a que s»; 020: párrafo partido a media oración: «…an causado en relación con las actividades realizadas por la» / «sociedad cuando tenían tal calidad, en la parte del interés » (y 69 más)",
+      "fecha": "2026-12-09",
+      "pdf": {
+        "sha256": "e7232b71e63c2a996ffdac8dbf8e508362fe4cd7d887cd0efb8669801f16e061",
+        "bytes": 1211462,
+        "etag": null,
+        "last_modified": "Fri, 01 Aug 2025 17:39:53 GMT"
+      },
+      "extractor": "5660f988fbfe5b99"
+    },
+    {
+      "clave": "puebla/codigo-fiscal-municipal",
+      "etiqueta": "Código Fiscal Municipal del Estado de Puebla",
+      "sigla": "CFM Pue",
+      "tipo": "ley",
+      "parser": "articulado",
+      "medio": "Periódico Oficial del Estado de Puebla",
+      "indice": "https://ojp.puebla.gob.mx/legislacion-del-estado/itemlist/search?searchword=C%C3%B3digo+Fiscal+Municipal",
+      "url": "https://ojp.puebla.gob.mx/media/k2/attachments/Codigo_Fiscal_Municipal_del_Estado_de_Puebla_16012017.pdf",
+      "estado": "excluida",
+      "motivo": "El filtro de forma, previo a la revisión completa contra el PDF, encontró defectos de extracción: 021: párrafo partido a media oración: «… demás casos, para determinar la preferencia de los créditos» / «fiscales se estará a lo siguiente:»; 033: párrafo partido a media oración: «…y los recargos, dichos recargos no excederán de los causados» / «durante un año.»; 085: párrafo partido a media oración: «…ificaciones por edictos se realizarán mediante publicaciones» / «durante tres días consecutivos, en uno de los periódicos de »; 125: párrafo partido a media oración: «…este Código, le serán aplicables las que establece la Ley de» / «Responsabilidades de los Servidores Públicos del Estado.»",
+      "fecha": "2026-12-09",
+      "pdf": {
+        "sha256": "2a8b3b97e97c093d74ce17d85288f5cc8be589e5fb43cf5680e4667a8efbd522",
+        "bytes": 534056,
+        "etag": null,
+        "last_modified": "Mon, 08 Nov 2021 20:52:23 GMT"
+      },
+      "extractor": "5660f988fbfe5b99"
+    },
+    {
+      "clave": "puebla/codigo-penal",
+      "etiqueta": "Código Penal del Estado Libre y Soberano de Puebla",
+      "sigla": "CP Pue",
+      "tipo": "ley",
+      "parser": "articulado",
+      "medio": "Periódico Oficial del Estado de Puebla",
+      "indice": "https://ojp.puebla.gob.mx/legislacion-del-estado/itemlist/search?searchword=C%C3%B3digo+Penal",
+      "estado": "excluida",
+      "motivo": "Varios títulos de sección salen unidos al artículo anterior (el rótulo lleva un guion bajo y la marca de su nota al pie), un artículo termina sin punto y hay artículos 'Se abroga' con la marca pegada.",
+      "fecha": "2026-12-09"
+    },
+    {
+      "clave": "puebla/ley-de-hacienda",
+      "etiqueta": "Ley de Hacienda para el Estado Libre y Soberano de Puebla",
+      "sigla": "LH Pue",
+      "tipo": "ley",
+      "parser": "articulado",
+      "medio": "Periódico Oficial del Estado de Puebla",
+      "indice": "https://ojp.puebla.gob.mx/legislacion-del-estado/itemlist/search?searchword=Ley+de+Hacienda+para+el+Estado",
+      "estado": "excluida",
+      "motivo": "El último artículo cierra con una tabla de factores por mes que el extractor toma por un encabezado.",
+      "fecha": "2026-12-09"
+    },
+    {
+      "clave": "puebla/ley-de-responsabilidades-de-los-servidores-publicos",
+      "etiqueta": "Ley de Responsabilidades de los Servidores Públicos del Estado de Puebla",
+      "sigla": "LRSP Pue",
+      "tipo": "ley",
+      "parser": "articulado",
+      "medio": "Periódico Oficial del Estado de Puebla",
+      "indice": "https://ojp.puebla.gob.mx/legislacion-del-estado/itemlist/search?searchword=Ley+de+Responsabilidades+de+los+Servidores+P%C3%BAblicos",
+      "estado": "excluida",
+      "motivo": "Un artículo termina con la marca numérica de su nota al pie después del punto, y el extractor lo toma por un encabezado.",
+      "fecha": "2026-12-09"
+    },
+    {
+      "clave": "puebla/ley-organica-de-la-administracion-publica",
+      "etiqueta": "Ley Orgánica de la Administración Pública del Estado de Puebla",
+      "sigla": "LOAP Pue",
+      "tipo": "ley",
+      "parser": "articulado",
+      "medio": "Periódico Oficial del Estado de Puebla",
+      "indice": "https://ojp.puebla.gob.mx/legislacion-del-estado/itemlist/search?searchword=Ley+Org%C3%A1nica+de+la+Administraci%C3%B3n+P%C3%BAblica",
+      "url": "https://ojp.puebla.gob.mx/media/k2/attachments/Ley_Org%C3%A1nica_de_la_Administraci%C3%B3n_P%C3%BAblica_del_Estado_de_Puebla_28102026_PDF.pdf",
+      "estado": "excluida",
+      "motivo": "El filtro de forma, previo a la revisión completa contra el PDF, encontró defectos de extracción: 035: párrafo partido a media oración: «…explotación del trabajo de niñas, niños y adolescentes, y la» / «discriminación laboral, así como todas aquéllas que, en gene»; 042: párrafo partido a media oración: «… visitas a los centros e instalaciones deportivas del Estado» / «para identificar y atender sus necesidades, de conformidad c»; 043: la nota «19 Denominación reformada el 19/jun/2025.» anota un encabezado de la estructura, no al artículo, y está entre sus párrafos; 044: párrafo partido a media oración: «…es y Municipales que presten las dependencias y entidades de» / «la Administración Pública Estatal y municipales, así como di»; 044: párrafo partido a media oración: «…nten vocaciones tempranas en la investigación, el desarrollo» / «tecnológico y la innovación, incrementando el interés y cono» (y 5 más)",
+      "fecha": "2026-12-09",
+      "pdf": {
+        "sha256": "3a51f21842e2183c7bc614496531f1e5ba90fbdc79bf3990e772c87e49eabd30",
+        "bytes": 669633,
+        "etag": null,
+        "last_modified": "Thu, 29 Oct 2026 17:04:42 GMT"
+      },
+      "extractor": "5660f988fbfe5b99"
+    },
+    {
+      "clave": "puebla/ley-organica-del-poder-judicial",
+      "etiqueta": "Ley Orgánica del Poder Judicial del Estado de Puebla",
+      "sigla": "LOPJ Pue",
+      "tipo": "ley",
+      "parser": "articulado",
+      "medio": "Periódico Oficial del Estado de Puebla",
+      "indice": "https://ojp.puebla.gob.mx/legislacion-del-estado/itemlist/search?searchword=Ley+Org%C3%A1nica+del+Poder+Judicial",
+      "url": "https://ojp.puebla.gob.mx/media/k2/attachments/Ley_Organica_del_Poder_Judicial_del_Estado_de_Puebla_T5_15032026.pdf",
+      "estado": "incluida",
+      "version": null,
+      "unidades": 175,
+      "pdf": {
+        "sha256": "348d34c536fc23c9b288fc041c76ac616b5c320c1375fefe8819b83746fa466e",
+        "bytes": 666454,
+        "etag": null,
+        "last_modified": "Mon, 20 Apr 2026 16:21:25 GMT"
+      },
+      "extractor": "5660f988fbfe5b99",
+      "extractor_sha": "73c09d772c17b55c3d20a7d5f9d795074a35d1cc",
+      "alta": {
+        "fecha": "2026-12-09",
+        "via": "limpia"
+      }
+    },
+    {
+      "clave": "puebla/ley-organica-del-poder-legislativo",
+      "etiqueta": "Ley Orgánica del Poder Legislativo del Estado Libre y Soberano de Puebla",
+      "sigla": "LOPL Pue",
+      "tipo": "ley",
+      "parser": "articulado",
+      "medio": "Periódico Oficial del Estado de Puebla",
+      "indice": "https://ojp.puebla.gob.mx/legislacion-del-estado/itemlist/search?searchword=Ley+Org%C3%A1nica+del+Poder+Legislativo",
+      "url": "https://ojp.puebla.gob.mx/media/k2/attachments/Ley_Organica_del_Poder_Legislativo_del_Estado_Libre_y_Soberano_de_Puebla_PDF.pdf",
+      "estado": "excluida",
+      "motivo": "El filtro de forma, previo a la revisión completa contra el PDF, encontró defectos de extracción: 031: párrafo partido a media oración: «…a obtenido el mayor número de votos y expedido la constancia» / «de mayoría respectiva, el Gobernador Electo otorgará la Prot»; 076: la nota «54 Denominación reformada el 10/sep/2019.» anota un encabezado de la estructura, no al artículo, y está entre sus párrafos; 081: párrafo partido a media oración: «…stencia física o virtual, según corresponda, de cuando menos» / «cinco Diputados y adoptará sus resoluciones por la mayoría d»; 093: párrafo partido a media oración: «…uados en las instalaciones del Congreso; así como personal y» / «elementos materiales suficientes para el cumplimiento de sus»; 098: párrafo partido a media oración: «…ado Presidente del Tribunal Superior de Justicia, la cual se» / «celebrará de conformidad con lo que se establezca en el Regl» (y 9 más)",
+      "fecha": "2026-12-09",
+      "pdf": {
+        "sha256": "db2abecaf0c3fc903d7e2248b98a5c26b5484f40108997e375e379e2294562ef",
+        "bytes": 1024808,
+        "etag": null,
+        "last_modified": "Thu, 29 Oct 2026 18:15:31 GMT"
+      },
+      "extractor": "5660f988fbfe5b99"
+    },
+    {
       "clave": "queretaro/codigo-ambiental",
       "etiqueta": "Código Ambiental del Estado de Querétaro",
       "sigla": "CA Qro",
