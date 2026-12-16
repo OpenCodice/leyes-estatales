@@ -211,6 +211,289 @@
       }
     },
     {
+      "clave": "chiapas/codigo-civil",
+      "etiqueta": "Código Civil para el Estado de Chiapas",
+      "sigla": "CC Chis",
+      "tipo": "ley",
+      "parser": "articulado",
+      "medio": "Periódico Oficial del Estado de Chiapas",
+      "indice": "https://web.congresochiapas.gob.mx/trabajo-legislativo/legislacion-vigente",
+      "estado": "excluida",
+      "motivo": "El PDF viene casi todo en mayúsculas y agrupa bloques de artículos derogados en un solo párrafo («ARTÍCULO 114.- (DEROGADO…) ARTÍCULO 115.- …»): el extractor los absorbe en el artículo anterior y pega títulos entre artículos.",
+      "fecha": "2026-12-16"
+    },
+    {
+      "clave": "chiapas/codigo-de-ejecucion-de-sanciones-penales-y-medidas-de-libertad-anticipada",
+      "etiqueta": "Código de Ejecución de Sanciones Penales y Medidas de Libertad Anticipada para el Estado de Chiapas",
+      "sigla": "CESP Chis",
+      "tipo": "ley",
+      "parser": "articulado",
+      "medio": "Periódico Oficial del Estado de Chiapas",
+      "indice": "https://web.congresochiapas.gob.mx/trabajo-legislativo/legislacion-vigente",
+      "url": "https://www.congresochiapas.gob.mx/new/Info-Parlamentaria/LEY_0005.pdf",
+      "estado": "excluida",
+      "motivo": "La revisión completa contra el PDF encontró defectos de extracción: 213: el epígrafe «Impugnación de constancias en Trabajo a Favor de la Comunidad.» quedó pegado en el mismo párrafo que «Los sentenciados podrán impugnar…». En el PDF (pág. 50) es un renglón propio, y en lo",
+      "fecha": "2026-12-16",
+      "pdf": {
+        "sha256": "c5a991f1ac3c1417f2544bb07d806119d1188a8444603c161db0b4f927313793",
+        "bytes": 365518,
+        "etag": null,
+        "last_modified": "Thu, 22 May 2025 21:28:18 GMT"
+      },
+      "extractor": "02fb5e707b68630d"
+    },
+    {
+      "clave": "chiapas/codigo-de-organizacion-del-poder-judicial",
+      "etiqueta": "Código de Organización del Poder Judicial del Estado de Chiapas",
+      "sigla": "COPJ Chis",
+      "tipo": "ley",
+      "parser": "articulado",
+      "medio": "Periódico Oficial del Estado de Chiapas",
+      "indice": "https://web.congresochiapas.gob.mx/trabajo-legislativo/legislacion-vigente",
+      "estado": "excluida",
+      "motivo": "Una línea suelta «Párrafo tercero. Se Deroga» queda pegada como encabezado al final del artículo 2.",
+      "fecha": "2026-12-16"
+    },
+    {
+      "clave": "chiapas/codigo-de-procedimientos-civiles",
+      "etiqueta": "Código de Procedimientos Civiles para el Estado de Chiapas",
+      "sigla": "CPC Chis",
+      "tipo": "ley",
+      "parser": "articulado",
+      "medio": "Periódico Oficial del Estado de Chiapas",
+      "indice": "https://web.congresochiapas.gob.mx/trabajo-legislativo/legislacion-vigente",
+      "estado": "excluida",
+      "motivo": "Artículos que absorben al siguiente (280 y 479-A, cuyo rótulo es «ART.») y una fracción IV suelta en el 935.",
+      "fecha": "2026-12-16"
+    },
+    {
+      "clave": "chiapas/codigo-fiscal",
+      "etiqueta": "Código Fiscal del Estado de Chiapas",
+      "sigla": "CF Chis",
+      "tipo": "ley",
+      "parser": "articulado",
+      "medio": "Periódico Oficial del Estado de Chiapas",
+      "indice": "https://web.congresochiapas.gob.mx/trabajo-legislativo/legislacion-vigente",
+      "estado": "excluida",
+      "motivo": "Una fórmula del artículo 276 queda sin su texto de contexto.",
+      "fecha": "2026-12-16"
+    },
+    {
+      "clave": "chiapas/codigo-penal",
+      "etiqueta": "Código Penal para el Estado de Chiapas",
+      "sigla": "CP Chis",
+      "tipo": "ley",
+      "parser": "articulado",
+      "medio": "Periódico Oficial del Estado de Chiapas",
+      "indice": "https://web.congresochiapas.gob.mx/trabajo-legislativo/legislacion-vigente",
+      "estado": "excluida",
+      "motivo": "Una nota de reforma duplicada queda pegada al final del artículo 323, notas de títulos quedan entre los párrafos del 320 Sextus y hay notas con el paréntesis sin cerrar (374 y 433).",
+      "fecha": "2026-12-16"
+    },
+    {
+      "clave": "chiapas/ley-de-desarrollo-constitucional-del-congreso",
+      "etiqueta": "Ley de Desarrollo Constitucional del Congreso del Estado de Chiapas",
+      "sigla": "LDCC Chis",
+      "tipo": "ley",
+      "parser": "articulado",
+      "medio": "Periódico Oficial del Estado de Chiapas",
+      "indice": "https://web.congresochiapas.gob.mx/trabajo-legislativo/legislacion-vigente",
+      "url": "https://www.congresochiapas.gob.mx/new/Info-Parlamentaria/LEY_0068.pdf",
+      "estado": "incluida",
+      "version": "2025-08-06",
+      "unidades": 255,
+      "pdf": {
+        "sha256": "68152449a5868e3c4c239446bac71cd7ea928e9952aee878137a6b3852782562",
+        "bytes": 595031,
+        "etag": null,
+        "last_modified": "Fri, 07 Aug 2026 17:49:34 GMT"
+      },
+      "extractor": "02fb5e707b68630d",
+      "extractor_sha": "36f6b01bee052e992fbfaba378c22c24afcb9a6d",
+      "alta": {
+        "fecha": "2026-12-16",
+        "via": "limpia"
+      }
+    },
+    {
+      "clave": "chiapas/ley-de-desarrollo-constitucional-en-materia-de-gobierno-y-administracion-municipal",
+      "etiqueta": "Ley de Desarrollo Constitucional en Materia de Gobierno y Administración Municipal del Estado de Chiapas",
+      "sigla": "LDCGAM Chis",
+      "tipo": "ley",
+      "parser": "articulado",
+      "medio": "Periódico Oficial del Estado de Chiapas",
+      "indice": "https://web.congresochiapas.gob.mx/trabajo-legislativo/legislacion-vigente",
+      "estado": "excluida",
+      "motivo": "Notas de adición con punto final que quedan como texto del artículo 62 y un párrafo partido a media oración en el 57.",
+      "fecha": "2026-12-16"
+    },
+    {
+      "clave": "chiapas/ley-de-instituciones-y-procedimientos-electorales",
+      "etiqueta": "Ley de Instituciones y Procedimientos Electorales del Estado de Chiapas",
+      "sigla": "LIPE Chis",
+      "tipo": "ley",
+      "parser": "articulado",
+      "medio": "Periódico Oficial del Estado de Chiapas",
+      "indice": "https://web.congresochiapas.gob.mx/trabajo-legislativo/legislacion-vigente",
+      "url": "https://www.congresochiapas.gob.mx/new/Info-Parlamentaria/LEY_0145.pdf",
+      "estado": "incluida",
+      "version": null,
+      "unidades": 345,
+      "pdf": {
+        "sha256": "34bc052e909c648a2fb88b007c1c58a005f6f57cb671bff0c96bee5bac241910",
+        "bytes": 1874631,
+        "etag": null,
+        "last_modified": "Thu, 17 Sep 2026 20:57:22 GMT"
+      },
+      "extractor": "02fb5e707b68630d",
+      "extractor_sha": "36f6b01bee052e992fbfaba378c22c24afcb9a6d",
+      "alta": {
+        "fecha": "2026-12-16",
+        "via": "limpia"
+      }
+    },
+    {
+      "clave": "chiapas/ley-de-procedimientos-administrativos",
+      "etiqueta": "Ley de Procedimientos Administrativos para el Estado de Chiapas",
+      "sigla": "LPA Chis",
+      "tipo": "ley",
+      "parser": "articulado",
+      "medio": "Periódico Oficial del Estado de Chiapas",
+      "indice": "https://web.congresochiapas.gob.mx/trabajo-legislativo/legislacion-vigente",
+      "url": "https://www.congresochiapas.gob.mx/new/Info-Parlamentaria/LEY_0048.pdf",
+      "estado": "excluida",
+      "motivo": "La revisión completa contra el PDF encontró defectos de extracción: 165: En el PDF (pág. 58) antes del rótulo del art. 165 hay tres notas de reforma: «(Reformado mediante P.O. Núm. 299 de fecha 11 de Mayo 2011.)», «(REFORMA PUBLICADA MEDIANTE P.O. NUM. 143-2DA. SECCION DE ",
+      "fecha": "2026-12-16",
+      "pdf": {
+        "sha256": "ad881ab4efc5fe7e2ad9f758b8fef95ee9a982015e928d6f6d0ecff9d65cc38a",
+        "bytes": 487403,
+        "etag": null,
+        "last_modified": "Thu, 03 Sep 2020 01:10:06 GMT"
+      },
+      "extractor": "02fb5e707b68630d"
+    },
+    {
+      "clave": "chiapas/ley-de-responsabilidades-administrativas",
+      "etiqueta": "Ley de Responsabilidades Administrativas para el Estado de Chiapas",
+      "sigla": "LRA Chis",
+      "tipo": "ley",
+      "parser": "articulado",
+      "medio": "Periódico Oficial del Estado de Chiapas",
+      "indice": "https://web.congresochiapas.gob.mx/trabajo-legislativo/legislacion-vigente",
+      "url": "https://www.congresochiapas.gob.mx/new/Info-Parlamentaria/LEY_0131.pdf",
+      "estado": "incluida",
+      "version": null,
+      "unidades": 269,
+      "pdf": {
+        "sha256": "0f9224b533a8666c28d88b8416da963ace2c76dab1cf856293034626b00c7980",
+        "bytes": 528886,
+        "etag": null,
+        "last_modified": "Fri, 20 Feb 2026 18:41:32 GMT"
+      },
+      "extractor": "02fb5e707b68630d",
+      "extractor_sha": "36f6b01bee052e992fbfaba378c22c24afcb9a6d",
+      "alta": {
+        "fecha": "2026-12-16",
+        "via": "limpia"
+      }
+    },
+    {
+      "clave": "chiapas/ley-de-salud",
+      "etiqueta": "Ley de Salud del Estado de Chiapas",
+      "sigla": "LS Chis",
+      "tipo": "ley",
+      "parser": "articulado",
+      "medio": "Periódico Oficial del Estado de Chiapas",
+      "indice": "https://web.congresochiapas.gob.mx/trabajo-legislativo/legislacion-vigente",
+      "estado": "excluida",
+      "motivo": "El artículo 125 agrupa en un solo párrafo la derogación de los artículos 125 Bis en adelante y el extractor los absorbe en el anterior.",
+      "fecha": "2026-12-16"
+    },
+    {
+      "clave": "chiapas/ley-del-servicio-civil-del-estado-y-los-municipios-de-chiapas",
+      "etiqueta": "Ley del Servicio Civil del Estado y los Municipios de Chiapas",
+      "sigla": "LSC Chis",
+      "tipo": "ley",
+      "parser": "articulado",
+      "medio": "Periódico Oficial del Estado de Chiapas",
+      "indice": "https://web.congresochiapas.gob.mx/trabajo-legislativo/legislacion-vigente",
+      "estado": "excluida",
+      "motivo": "El PDF va todo en mayúsculas y el extractor solo reconoce 8 de sus artículos; el artículo 7 queda truncado.",
+      "fecha": "2026-12-16"
+    },
+    {
+      "clave": "chiapas/ley-del-sistema-estatal-de-seguridad-publica",
+      "etiqueta": "Ley del Sistema Estatal de Seguridad Pública",
+      "sigla": "LSESP Chis",
+      "tipo": "ley",
+      "parser": "articulado",
+      "medio": "Periódico Oficial del Estado de Chiapas",
+      "indice": "https://web.congresochiapas.gob.mx/trabajo-legislativo/legislacion-vigente",
+      "estado": "excluida",
+      "motivo": "El artículo 173 absorbe al siguiente, el 156 queda partido a media oración y el último párrafo del 169 es el título del capítulo que sigue.",
+      "fecha": "2026-12-16"
+    },
+    {
+      "clave": "chiapas/ley-organica-de-la-administracion-publica",
+      "etiqueta": "Ley Orgánica de la Administración Pública del Estado de Chiapas",
+      "sigla": "LOAP Chis",
+      "tipo": "ley",
+      "parser": "articulado",
+      "medio": "Periódico Oficial del Estado de Chiapas",
+      "indice": "https://web.congresochiapas.gob.mx/trabajo-legislativo/legislacion-vigente",
+      "url": "https://www.congresochiapas.gob.mx/new/Info-Parlamentaria/LEY_0065.pdf",
+      "estado": "excluida",
+      "motivo": "La revisión completa contra el PDF encontró defectos de extracción: 014: el artículo 14 aparece como un solo párrafo, pero en el PDF el primer párrafo termina en «…quienes se encargarán de verificarlo.» (fin de la pág. 9, línea corta que cierra párrafo) y «Asimismo, serán ",
+      "fecha": "2026-12-16",
+      "pdf": {
+        "sha256": "9739b02153857b4467e9115272af935c996414d6cfe56a62fa4b988ae4e54617",
+        "bytes": 514895,
+        "etag": null,
+        "last_modified": "Thu, 09 Jul 2026 21:38:00 GMT"
+      },
+      "extractor": "02fb5e707b68630d"
+    },
+    {
+      "clave": "chiapas/ley-organica-de-la-fiscalia-general",
+      "etiqueta": "Ley Orgánica de la Fiscalía General del Estado de Chiapas",
+      "sigla": "LOFG Chis",
+      "tipo": "ley",
+      "parser": "articulado",
+      "medio": "Periódico Oficial del Estado de Chiapas",
+      "indice": "https://web.congresochiapas.gob.mx/trabajo-legislativo/legislacion-vigente",
+      "url": "https://www.congresochiapas.gob.mx/new/Info-Parlamentaria/LEY_0120.pdf",
+      "estado": "excluida",
+      "motivo": "La revisión completa contra el PDF encontró defectos de extracción: 052: al final del art. 52 quedaron dos notas de reforma («(REFORMA PUBLICADA MEDIANTE P.O. NÚM. 251 ... 2022)» y «REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 020, ... 2025)», esta última sin paréntesis de aper; 053: no tiene sus dos notas de reforma previas al rótulo (pág. 26); quedaron pegadas al final del art. 52",
+      "fecha": "2026-12-16",
+      "pdf": {
+        "sha256": "79ae2eda60ca325e3652b61e3854a2164039fb46398f6b6d9c62526b04695116",
+        "bytes": 417156,
+        "etag": null,
+        "last_modified": "Wed, 29 Oct 2025 20:56:17 GMT"
+      },
+      "extractor": "02fb5e707b68630d"
+    },
+    {
+      "clave": "chiapas/ley-organica-del-tribunal-de-justicia-administrativa",
+      "etiqueta": "Ley Orgánica del Tribunal de Justicia Administrativa del Estado de Chiapas",
+      "sigla": "LOTJA Chis",
+      "tipo": "ley",
+      "parser": "articulado",
+      "medio": "Periódico Oficial del Estado de Chiapas",
+      "indice": "https://web.congresochiapas.gob.mx/trabajo-legislativo/legislacion-vigente",
+      "url": "https://www.congresochiapas.gob.mx/new/Info-Parlamentaria/LEY_0132.pdf",
+      "estado": "excluida",
+      "motivo": "La revisión completa contra el PDF encontró defectos de extracción: 038: En el PDF (pág. 26) la fracción I tiene tachado (línea sobre «chiapaneco o chiapaneca») el texto que la SCJN declaró inválido (AI 68/2025). El extracto lo deja como texto vigente sin marca alguna. Ade; 046: Mismo defecto que en el 038 (pág. 32): la fracción I tiene tachado «chiapaneco o chiapaneca», invalidado por la SCJN (AI 68/2025), y el extracto lo publica como vigente. La nota de invalidez quedó com",
+      "fecha": "2026-12-16",
+      "pdf": {
+        "sha256": "cb7c3e29ad063decad5c2ffda828ac18e830aa4eb6c2476ca6db93fe722b0c37",
+        "bytes": 371989,
+        "etag": null,
+        "last_modified": "Tue, 10 Mar 2026 21:40:22 GMT"
+      },
+      "extractor": "02fb5e707b68630d"
+    },
+    {
       "clave": "guanajuato/codigo-civil",
       "etiqueta": "Código Civil para el Estado de Guanajuato",
       "sigla": "CC Gto",
