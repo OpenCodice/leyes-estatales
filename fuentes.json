@@ -1318,8 +1318,8 @@
         "etag": "\"2760b-62f2745448ab2\"",
         "last_modified": "Thu, 27 Feb 2025 22:32:52 GMT"
       },
-      "extractor": "92e3e534da738efa",
-      "extractor_sha": "feccce840bd7484acf384062ab8068d78cf56eb5",
+      "extractor": "46c2b0ee3f3693c9",
+      "extractor_sha": "ba8d4f4f9a40bd505923a55fc1ec1f169200eb44",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -1367,8 +1367,8 @@
         "etag": "\"85222-5f2a45def9cfb\"",
         "last_modified": "Thu, 19 Jan 2023 21:10:48 GMT"
       },
-      "extractor": "92e3e534da738efa",
-      "extractor_sha": "feccce840bd7484acf384062ab8068d78cf56eb5",
+      "extractor": "46c2b0ee3f3693c9",
+      "extractor_sha": "ba8d4f4f9a40bd505923a55fc1ec1f169200eb44",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -1382,18 +1382,18 @@
       "parser": "articulado",
       "medio": "Periódico Oficial del Estado de Nuevo León",
       "indice": "https://www.hcnl.gob.mx/trabajo_legislativo/leyes/codigos.php",
-      "url": "https://www.hcnl.gob.mx/trabajo_legislativo/leyes/pdf/CODIGO%20PENAL%20PARA%20EL%20ESTADO%20DE%20%20NUEVO%20LEON.pdf?2026-11-13",
+      "url": "https://www.hcnl.gob.mx/trabajo_legislativo/leyes/pdf/CODIGO%20PENAL%20PARA%20EL%20ESTADO%20DE%20NUEVO%20LEON.pdf",
       "estado": "incluida",
-      "version": "2026-11-13",
-      "unidades": 598,
+      "version": "2026-12-09",
+      "unidades": 600,
       "pdf": {
-        "sha256": "29519fb47a0e0d68b61d5ba936b274df394cedeac8e7ed5a28ca6dd05826ecc8",
-        "bytes": 1223337,
-        "etag": "\"12aaa9-660aa7bac9b97\"",
-        "last_modified": "Fri, 20 Nov 2026 00:39:55 GMT"
+        "sha256": "33029ee875d92f876647e45716d518f7bf35f4fcf3f6f902be1387903872eafb",
+        "bytes": 1226557,
+        "etag": "\"12b73d-662658da70b4a\"",
+        "last_modified": "Sat, 12 Dec 2026 01:16:08 GMT"
       },
-      "extractor": "cf7eb0ac26b30048",
-      "extractor_sha": "911f010a6e84c4222c672fbdc0889d2fd21557a6",
+      "extractor": "46c2b0ee3f3693c9",
+      "extractor_sha": "ba8d4f4f9a40bd505923a55fc1ec1f169200eb44",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -1417,8 +1417,8 @@
         "etag": "\"52d2e-5ff9ae31d35ba\"",
         "last_modified": "Mon, 03 Jul 2023 20:19:43 GMT"
       },
-      "extractor": "92e3e534da738efa",
-      "extractor_sha": "feccce840bd7484acf384062ab8068d78cf56eb5",
+      "extractor": "46c2b0ee3f3693c9",
+      "extractor_sha": "ba8d4f4f9a40bd505923a55fc1ec1f169200eb44",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -1442,8 +1442,8 @@
         "etag": "\"10b255-64cb86823cd6b\"",
         "last_modified": "Wed, 11 Mar 2026 04:52:45 GMT"
       },
-      "extractor": "92e3e534da738efa",
-      "extractor_sha": "feccce840bd7484acf384062ab8068d78cf56eb5",
+      "extractor": "46c2b0ee3f3693c9",
+      "extractor_sha": "ba8d4f4f9a40bd505923a55fc1ec1f169200eb44",
       "alta": {
         "fecha": "2026-11-20",
         "via": "limpia"
@@ -1467,8 +1467,8 @@
         "etag": "\"42031-5d4b1836e737a\"",
         "last_modified": "Mon, 03 Jan 2022 18:16:02 GMT"
       },
-      "extractor": "92e3e534da738efa",
-      "extractor_sha": "feccce840bd7484acf384062ab8068d78cf56eb5",
+      "extractor": "46c2b0ee3f3693c9",
+      "extractor_sha": "ba8d4f4f9a40bd505923a55fc1ec1f169200eb44",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -1492,8 +1492,8 @@
         "etag": "\"819f3-6435aab2caed8\"",
         "last_modified": "Wed, 12 Nov 2025 00:15:58 GMT"
       },
-      "extractor": "92e3e534da738efa",
-      "extractor_sha": "feccce840bd7484acf384062ab8068d78cf56eb5",
+      "extractor": "46c2b0ee3f3693c9",
+      "extractor_sha": "ba8d4f4f9a40bd505923a55fc1ec1f169200eb44",
       "alta": {
         "fecha": "2026-11-20",
         "via": "limpia"
@@ -1541,8 +1541,8 @@
         "etag": "\"fa42-5c0e5d0b76764\"",
         "last_modified": "Mon, 26 Apr 2021 20:16:05 GMT"
       },
-      "extractor": "92e3e534da738efa",
-      "extractor_sha": "feccce840bd7484acf384062ab8068d78cf56eb5",
+      "extractor": "46c2b0ee3f3693c9",
+      "extractor_sha": "ba8d4f4f9a40bd505923a55fc1ec1f169200eb44",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -1566,8 +1566,8 @@
         "etag": "\"7edc3-65d2d3a103c6a\"",
         "last_modified": "Tue, 06 Oct 2026 14:58:09 GMT"
       },
-      "extractor": "92e3e534da738efa",
-      "extractor_sha": "feccce840bd7484acf384062ab8068d78cf56eb5",
+      "extractor": "46c2b0ee3f3693c9",
+      "extractor_sha": "ba8d4f4f9a40bd505923a55fc1ec1f169200eb44",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -1591,8 +1591,8 @@
         "etag": "\"6ad3e-660aa831342da\"",
         "last_modified": "Fri, 20 Nov 2026 00:42:00 GMT"
       },
-      "extractor": "92e3e534da738efa",
-      "extractor_sha": "feccce840bd7484acf384062ab8068d78cf56eb5",
+      "extractor": "46c2b0ee3f3693c9",
+      "extractor_sha": "ba8d4f4f9a40bd505923a55fc1ec1f169200eb44",
       "alta": {
         "fecha": "2026-11-20",
         "via": "limpia"
@@ -1616,8 +1616,8 @@
         "etag": "\"5f0f0-65ab557652484\"",
         "last_modified": "Sat, 05 Sep 2026 05:06:02 GMT"
       },
-      "extractor": "92e3e534da738efa",
-      "extractor_sha": "feccce840bd7484acf384062ab8068d78cf56eb5",
+      "extractor": "46c2b0ee3f3693c9",
+      "extractor_sha": "ba8d4f4f9a40bd505923a55fc1ec1f169200eb44",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -1641,8 +1641,8 @@
         "etag": "\"2ba14-62f26d36c7f78\"",
         "last_modified": "Thu, 27 Feb 2025 22:01:02 GMT"
       },
-      "extractor": "92e3e534da738efa",
-      "extractor_sha": "feccce840bd7484acf384062ab8068d78cf56eb5",
+      "extractor": "46c2b0ee3f3693c9",
+      "extractor_sha": "ba8d4f4f9a40bd505923a55fc1ec1f169200eb44",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -1666,8 +1666,8 @@
         "etag": "\"a3f45-65d2d4348484e\"",
         "last_modified": "Tue, 06 Oct 2026 15:00:43 GMT"
       },
-      "extractor": "92e3e534da738efa",
-      "extractor_sha": "feccce840bd7484acf384062ab8068d78cf56eb5",
+      "extractor": "46c2b0ee3f3693c9",
+      "extractor_sha": "ba8d4f4f9a40bd505923a55fc1ec1f169200eb44",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -1691,8 +1691,8 @@
         "etag": "\"a89c0-65ab55c050aa6\"",
         "last_modified": "Sat, 05 Sep 2026 05:07:19 GMT"
       },
-      "extractor": "92e3e534da738efa",
-      "extractor_sha": "feccce840bd7484acf384062ab8068d78cf56eb5",
+      "extractor": "46c2b0ee3f3693c9",
+      "extractor_sha": "ba8d4f4f9a40bd505923a55fc1ec1f169200eb44",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -1716,8 +1716,8 @@
         "etag": "\"edfc6-5dd808613617d\"",
         "last_modified": "Mon, 25 Apr 2022 20:35:58 GMT"
       },
-      "extractor": "92e3e534da738efa",
-      "extractor_sha": "feccce840bd7484acf384062ab8068d78cf56eb5",
+      "extractor": "46c2b0ee3f3693c9",
+      "extractor_sha": "ba8d4f4f9a40bd505923a55fc1ec1f169200eb44",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -1741,8 +1741,8 @@
         "etag": "\"46699-62cb5756b26ee\"",
         "last_modified": "Mon, 27 Jan 2025 19:55:30 GMT"
       },
-      "extractor": "92e3e534da738efa",
-      "extractor_sha": "feccce840bd7484acf384062ab8068d78cf56eb5",
+      "extractor": "46c2b0ee3f3693c9",
+      "extractor_sha": "ba8d4f4f9a40bd505923a55fc1ec1f169200eb44",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -1766,8 +1766,8 @@
         "etag": "\"19bb0-6557a65af3bfa\"",
         "last_modified": "Tue, 30 Jun 2026 15:40:40 GMT"
       },
-      "extractor": "92e3e534da738efa",
-      "extractor_sha": "feccce840bd7484acf384062ab8068d78cf56eb5",
+      "extractor": "46c2b0ee3f3693c9",
+      "extractor_sha": "ba8d4f4f9a40bd505923a55fc1ec1f169200eb44",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -1791,8 +1791,8 @@
         "etag": "\"ff06c-5fcf48b76132e\"",
         "last_modified": "Wed, 31 May 2023 03:02:05 GMT"
       },
-      "extractor": "92e3e534da738efa",
-      "extractor_sha": "feccce840bd7484acf384062ab8068d78cf56eb5",
+      "extractor": "46c2b0ee3f3693c9",
+      "extractor_sha": "ba8d4f4f9a40bd505923a55fc1ec1f169200eb44",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -1816,8 +1816,8 @@
         "etag": "\"4312e-5cd9ce6142b87\"",
         "last_modified": "Tue, 05 Oct 2021 15:44:02 GMT"
       },
-      "extractor": "92e3e534da738efa",
-      "extractor_sha": "feccce840bd7484acf384062ab8068d78cf56eb5",
+      "extractor": "46c2b0ee3f3693c9",
+      "extractor_sha": "ba8d4f4f9a40bd505923a55fc1ec1f169200eb44",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -1831,21 +1831,17 @@
       "parser": "articulado",
       "medio": "Periódico Oficial del Estado de Nuevo León",
       "indice": "https://www.hcnl.gob.mx/trabajo_legislativo/leyes/",
-      "url": "https://www.hcnl.gob.mx/trabajo_legislativo/leyes/pdf/LEY%20ORGANICA%20DE%20LA%20FISCALIA%20GENERAL%20DE%20JUSTICIA%20DEL%20ESTADO%20DE%20NUEVO%20LEON.pdf?2026-06-15",
+      "url": "https://www.hcnl.gob.mx/trabajo_legislativo/leyes/pdf/LEY%20ORGANICA%20DE%20LA%20FISCALIA%20GENERAL%20DE%20JUSTICIA%20DEL%20ESTADO%20DE%20NUEVO%20LEON.pdf",
       "estado": "excluida",
-      "motivo": "La revisión completa contra el PDF encontró defectos de extracción: 033-bis: la nota «_(ADICIONADO, P.O. 12 DE FEBRERO DE 2024)_» quedó como primer párrafo del artículo 33 Bis, pero en el PDF (pág. 23) es la nota del encabezado «CAPÍTULO VIII BIS / DE LA FISCALÍA ESPECIALIZADA Sin arreglo automático tras 3 intentos: se reintenta cuando cambie su PDF.",
-      "fecha": "2026-11-18",
+      "motivo": "La revisión completa contra el PDF encontró defectos de extracción: 033-bis: el primer párrafo «_(ADICIONADO, P.O. 12 DE FEBRERO DE 2024)_» no es nota del artículo: en el PDF (pág. 23, final) va debajo del título «CAPÍTULO VIII BIS», es decir, anota el encabezado del capítulo,",
+      "fecha": "2026-12-17",
       "pdf": {
-        "sha256": "ec737dabf50e2a0c9ecc052715273c94105183e2c80121de84ba0083ec65fcb8",
-        "bytes": 471499,
-        "etag": "\"731cb-65ab5606f4a68\"",
-        "last_modified": "Sat, 05 Sep 2026 05:08:33 GMT"
+        "sha256": "389be35162df416b95581ba90cef069872bf041e8d4eeceb0631d776deeb97cb",
+        "bytes": 471635,
+        "etag": "\"73253-6623df33b9f26\"",
+        "last_modified": "Thu, 10 Dec 2026 02:01:13 GMT"
       },
-      "extractor": "6e02aa04de997d9b",
-      "reparacion": {
-        "intentos": 3,
-        "agotada": true
-      }
+      "extractor": "46c2b0ee3f3693c9"
     },
     {
       "clave": "nuevo-leon/ley-organica-del-poder-judicial",
@@ -1865,8 +1861,8 @@
         "etag": "\"634d6-5dfdbe16e545c\"",
         "last_modified": "Wed, 25 May 2022 20:25:56 GMT"
       },
-      "extractor": "92e3e534da738efa",
-      "extractor_sha": "feccce840bd7484acf384062ab8068d78cf56eb5",
+      "extractor": "46c2b0ee3f3693c9",
+      "extractor_sha": "ba8d4f4f9a40bd505923a55fc1ec1f169200eb44",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -1890,8 +1886,8 @@
         "etag": "\"6f779-653c6d4c6ae61\"",
         "last_modified": "Tue, 09 Jun 2026 00:01:38 GMT"
       },
-      "extractor": "92e3e534da738efa",
-      "extractor_sha": "feccce840bd7484acf384062ab8068d78cf56eb5",
+      "extractor": "46c2b0ee3f3693c9",
+      "extractor_sha": "ba8d4f4f9a40bd505923a55fc1ec1f169200eb44",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
