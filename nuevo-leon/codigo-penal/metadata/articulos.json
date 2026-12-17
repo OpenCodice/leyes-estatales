@@ -5,8 +5,8 @@
   "tipo": "ley",
   "fuente": "https://www.hcnl.gob.mx/trabajo_legislativo/leyes/codigos.php",
   "medio": "Periódico Oficial del Estado de Nuevo León",
-  "version": "2026-11-13",
-  "num_articulos": 598,
+  "version": "2026-12-09",
+  "num_articulos": 600,
   "articulos": [
     {
       "clave": "001",
@@ -919,11 +919,11 @@
       "epigrafe": "",
       "contexto": "PENAS · DISPOSICIONES GENERALES",
       "derogado": false,
-      "ultima_reforma": "2004-07-28",
+      "ultima_reforma": "2026-12-09",
       "num_reformas": 2,
       "reformas": [
-        "2000-01-03",
-        "2004-07-28"
+        "2004-07-28",
+        "2026-12-09"
       ],
       "archivo": "nuevo-leon/codigo-penal/articulos/046.md"
     },
@@ -8598,13 +8598,52 @@
       "epigrafe": "",
       "contexto": "DELITOS DE PELIGRO · ABANDONO DE PERSONAS",
       "derogado": false,
-      "ultima_reforma": "2021-04-23",
-      "num_reformas": 2,
+      "ultima_reforma": "2026-12-03",
+      "num_reformas": 1,
       "reformas": [
-        "2006-09-10",
-        "2021-04-23"
+        "2026-12-03"
       ],
       "archivo": "nuevo-leon/codigo-penal/articulos/335.md"
+    },
+    {
+      "clave": "335-bis",
+      "articulo": 335,
+      "letra": "",
+      "ordinal": "Bis",
+      "etiqueta": "Artículo 335 Bis",
+      "cita": "Artículo 335 Bis CP NL",
+      "titulo": "TITULO DECIMO SEXTO. DELITOS DE PELIGRO",
+      "capitulo": "CAPITULO II. ABANDONO DE PERSONAS",
+      "seccion": "",
+      "epigrafe": "",
+      "contexto": "DELITOS DE PELIGRO · ABANDONO DE PERSONAS",
+      "derogado": false,
+      "ultima_reforma": "2026-12-03",
+      "num_reformas": 1,
+      "reformas": [
+        "2026-12-03"
+      ],
+      "archivo": "nuevo-leon/codigo-penal/articulos/335-bis.md"
+    },
+    {
+      "clave": "335-bis-1",
+      "articulo": 335,
+      "letra": "",
+      "ordinal": "Bis",
+      "etiqueta": "Artículo 335 Bis 1",
+      "cita": "Artículo 335 Bis 1 CP NL",
+      "titulo": "TITULO DECIMO SEXTO. DELITOS DE PELIGRO",
+      "capitulo": "CAPITULO II. ABANDONO DE PERSONAS",
+      "seccion": "",
+      "epigrafe": "",
+      "contexto": "DELITOS DE PELIGRO · ABANDONO DE PERSONAS",
+      "derogado": false,
+      "ultima_reforma": "2026-12-03",
+      "num_reformas": 1,
+      "reformas": [
+        "2026-12-03"
+      ],
+      "archivo": "nuevo-leon/codigo-penal/articulos/335-bis-1.md"
     },
     {
       "clave": "336",
