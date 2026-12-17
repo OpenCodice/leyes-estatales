@@ -250,9 +250,17 @@
       "parser": "articulado",
       "medio": "Periódico Oficial del Estado de Chiapas",
       "indice": "https://web.congresochiapas.gob.mx/trabajo-legislativo/legislacion-vigente",
+      "url": "https://www.congresochiapas.gob.mx/new/Info-Parlamentaria/LEY_0008.pdf",
       "estado": "excluida",
-      "motivo": "Una línea suelta «Párrafo tercero. Se Deroga» queda pegada como encabezado al final del artículo 2.",
-      "fecha": "2026-12-16"
+      "motivo": "1 unidades no reproducen el PDF (chiapas/codigo-de-organizacion-del-poder-judicial/002)",
+      "fecha": "2026-12-17",
+      "pdf": {
+        "sha256": "d377fb1c7440e9e1704739135c3f461fe3bfa136e7816c254fcfd54f5583ec50",
+        "bytes": 772156,
+        "etag": null,
+        "last_modified": "Wed, 05 Aug 2026 17:25:16 GMT"
+      },
+      "extractor": "46c2b0ee3f3693c9"
     },
     {
       "clave": "chiapas/codigo-de-procedimientos-civiles",
@@ -262,9 +270,17 @@
       "parser": "articulado",
       "medio": "Periódico Oficial del Estado de Chiapas",
       "indice": "https://web.congresochiapas.gob.mx/trabajo-legislativo/legislacion-vigente",
+      "url": "https://www.congresochiapas.gob.mx/new/Info-Parlamentaria/LEY_0009.pdf",
       "estado": "excluida",
-      "motivo": "Artículos que absorben al siguiente (280 y 479-A, cuyo rótulo es «ART.») y una fracción IV suelta en el 935.",
-      "fecha": "2026-12-16"
+      "motivo": "El filtro de forma, previo a la revisión completa contra el PDF, encontró defectos de extracción: 280: el artículo absorbió a otro: su cuerpo contiene el rótulo «ART. 280-BIS.- AL PRESENTAR LA DEMANDA, EXPR…» y no existe archivo 280-bis; 479: el artículo absorbió a otro: su cuerpo contiene el rótulo «ART. 479-A.- EN LOS PROCEDIMIENTOS DE ARRE…» y no existe archivo 479-a; 848-sextus: el artículo absorbió a otro: su cuerpo contiene el rótulo «ART. 848 SEPTIMUS. EL QUE SE OPONGA AL TRAMITE N…» y no existe archivo 848-septimus; 935: párrafo suelto «IV.-», sin el texto de su fracción; 945: la nota «(REFORMADA SU DENOMINACIÓN, P.O. 11 DE MAYO DE 1998)» anota un encabezado de la estructura, no al artículo, y está entre sus párrafos (y 3 más)",
+      "fecha": "2026-12-17",
+      "pdf": {
+        "sha256": "20ba6810adc45410f36958c530d728c82231863fad0ce46b94a5a6aa2abcb16a",
+        "bytes": 1469840,
+        "etag": null,
+        "last_modified": "Fri, 15 Mar 2019 15:02:03 GMT"
+      },
+      "extractor": "46c2b0ee3f3693c9"
     },
     {
       "clave": "chiapas/codigo-fiscal",
@@ -274,9 +290,17 @@
       "parser": "articulado",
       "medio": "Periódico Oficial del Estado de Chiapas",
       "indice": "https://web.congresochiapas.gob.mx/trabajo-legislativo/legislacion-vigente",
+      "url": "https://www.congresochiapas.gob.mx/new/Info-Parlamentaria/LEY_0007.pdf",
       "estado": "excluida",
-      "motivo": "Una fórmula del artículo 276 queda sin su texto de contexto.",
-      "fecha": "2026-12-16"
+      "motivo": "1 unidades no reproducen el PDF (chiapas/codigo-fiscal/276)",
+      "fecha": "2026-12-17",
+      "pdf": {
+        "sha256": "9a9e9ed990a0034323a8100bf2ec6fd45bb74efd6663c229c581f27810f78671",
+        "bytes": 1931973,
+        "etag": null,
+        "last_modified": "Tue, 16 Dec 2025 20:36:57 GMT"
+      },
+      "extractor": "46c2b0ee3f3693c9"
     },
     {
       "clave": "chiapas/codigo-penal",
@@ -286,9 +310,17 @@
       "parser": "articulado",
       "medio": "Periódico Oficial del Estado de Chiapas",
       "indice": "https://web.congresochiapas.gob.mx/trabajo-legislativo/legislacion-vigente",
+      "url": "https://www.congresochiapas.gob.mx/new/Info-Parlamentaria/LEY_0012.pdf",
       "estado": "excluida",
-      "motivo": "Una nota de reforma duplicada queda pegada al final del artículo 323, notas de títulos quedan entre los párrafos del 320 Sextus y hay notas con el paréntesis sin cerrar (374 y 433).",
-      "fecha": "2026-12-16"
+      "motivo": "El filtro de forma, previo a la revisión completa contra el PDF, encontró defectos de extracción: 015-bis: párrafo suelto «32.», sin el texto de su fracción; 320-sextus: la nota «(Título adicionado mediante P.O. Núm. 131 de fecha 14 de octubre de 2020. Decreto 005)» anota un encabezado de la estructura, no al artículo, y está entre sus párrafos; 320-sextus: la nota de reforma «(Título adicionado mediante P.O. Núm. 131 de fecha 14 de octubre de 2020. Decreto 005)» quedó como texto del artículo, sin marcar como nota; 433: el párrafo marcado como nota lleva texto después de la nota: «(ULTIMA REFORMA PUBLICADA MEDIANTE P.O. NÚM. 217 DE FECHA 31 DE DICIEMBRE DE 2015(DECRETO NUM. 043) IV.- Al que valiéndose del cargo que o",
+      "fecha": "2026-12-17",
+      "pdf": {
+        "sha256": "7736f0aca60c25db0f1dc5f0e550671ec14107cff2be58d52c0e45976acde195",
+        "bytes": 1304809,
+        "etag": null,
+        "last_modified": "Wed, 04 Nov 2026 20:01:35 GMT"
+      },
+      "extractor": "46c2b0ee3f3693c9"
     },
     {
       "clave": "chiapas/ley-de-adquisiciones-arrendamiento-de-bienes-muebles-y-la-contratacion-de-servicios",
@@ -348,9 +380,42 @@
       "parser": "articulado",
       "medio": "Periódico Oficial del Estado de Chiapas",
       "indice": "https://web.congresochiapas.gob.mx/trabajo-legislativo/legislacion-vigente",
+      "url": "https://www.congresochiapas.gob.mx/new/Info-Parlamentaria/LEY_0073.pdf",
       "estado": "excluida",
-      "motivo": "Notas de adición con punto final que quedan como texto del artículo 62 y un párrafo partido a media oración en el 57.",
-      "fecha": "2026-12-16"
+      "motivo": "El filtro de forma, previo a la revisión completa contra el PDF, encontró defectos de extracción: 057: párrafo partido a media oración: «…entos y mecanismos a que se refiere el artículo 45, fracción» / «LXIV de esta Ley; para la formalización de dichas operacione»; 062: la nota de reforma «Adición publicada mediante P.O. número 033 de fecha 08 de mayo del año 2019.» quedó como texto del artículo, sin marcar como nota; 062: la nota de reforma «Adición publicada mediante P.O. número 033 de fecha 08 de mayo del año 2019.» quedó como texto del artículo, sin marcar como nota; 062: la nota de reforma «Adición publicada mediante P.O. número 233 de fecha 13 de julio del año 2022.» quedó como texto del artículo, sin marcar como nota; 212: la nota de reforma «Adición publicada mediante P.O. número 033 de fecha 08 de mayo del año 2019.» quedó como texto del artículo, sin marcar como nota (y 4 más)",
+      "fecha": "2026-12-17",
+      "pdf": {
+        "sha256": "be8f523efe60321df7a9b0a76b5bf146565b1b08d65f53c2f249f6af22efe919",
+        "bytes": 732109,
+        "etag": null,
+        "last_modified": "Mon, 07 Sep 2026 20:47:02 GMT"
+      },
+      "extractor": "46c2b0ee3f3693c9"
+    },
+    {
+      "clave": "chiapas/ley-de-educacion",
+      "etiqueta": "Ley de Educación para el Estado Libre y Soberano de Chiapas",
+      "sigla": "LE Chis",
+      "tipo": "ley",
+      "parser": "articulado",
+      "medio": "Periódico Oficial del Estado de Chiapas",
+      "indice": "https://web.congresochiapas.gob.mx/trabajo-legislativo/legislacion-vigente",
+      "url": "https://www.congresochiapas.gob.mx/new/Info-Parlamentaria/LEY_0030.pdf",
+      "estado": "incluida",
+      "version": "2026-05-27",
+      "unidades": 183,
+      "pdf": {
+        "sha256": "99e8e041eaec6d7828d3e98965fbc569329fc3d843e337db0e4a769c7220ee9f",
+        "bytes": 622476,
+        "etag": null,
+        "last_modified": "Mon, 13 Jul 2026 21:44:14 GMT"
+      },
+      "extractor": "46c2b0ee3f3693c9",
+      "extractor_sha": "8cfc0807b0d34f8dd4a1a820842e49c7bd8719d3",
+      "alta": {
+        "fecha": "2026-12-17",
+        "via": "limpia"
+      }
     },
     {
       "clave": "chiapas/ley-de-fiscalizacion-y-rendicion-de-cuentas",
@@ -590,6 +655,31 @@
       }
     },
     {
+      "clave": "chiapas/ley-del-patrimonio",
+      "etiqueta": "Ley del Patrimonio del Estado de Chiapas",
+      "sigla": "LPat Chis",
+      "tipo": "ley",
+      "parser": "articulado",
+      "medio": "Periódico Oficial del Estado de Chiapas",
+      "indice": "https://web.congresochiapas.gob.mx/trabajo-legislativo/legislacion-vigente",
+      "url": "https://www.congresochiapas.gob.mx/new/Info-Parlamentaria/LEY_0074.pdf",
+      "estado": "incluida",
+      "version": "2024-09-11",
+      "unidades": 74,
+      "pdf": {
+        "sha256": "b3d57857fc08791e98b6baae6499d4e247998cc5e072d5a831a178ce899ccbc3",
+        "bytes": 261500,
+        "etag": null,
+        "last_modified": "Tue, 17 Sep 2024 19:55:32 GMT"
+      },
+      "extractor": "46c2b0ee3f3693c9",
+      "extractor_sha": "8cfc0807b0d34f8dd4a1a820842e49c7bd8719d3",
+      "alta": {
+        "fecha": "2026-12-17",
+        "via": "limpia"
+      }
+    },
+    {
       "clave": "chiapas/ley-del-servicio-civil-del-estado-y-los-municipios-de-chiapas",
       "etiqueta": "Ley del Servicio Civil del Estado y los Municipios de Chiapas",
       "sigla": "LSC Chis",
@@ -597,9 +687,17 @@
       "parser": "articulado",
       "medio": "Periódico Oficial del Estado de Chiapas",
       "indice": "https://web.congresochiapas.gob.mx/trabajo-legislativo/legislacion-vigente",
+      "url": "https://www.congresochiapas.gob.mx/new/Info-Parlamentaria/LEY_0058.pdf",
       "estado": "excluida",
-      "motivo": "El PDF va todo en mayúsculas y el extractor solo reconoce 8 de sus artículos; el artículo 7 queda truncado.",
-      "fecha": "2026-12-16"
+      "motivo": "1 unidades no reproducen el PDF (chiapas/ley-del-servicio-civil-del-estado-y-los-municipios-de-chiapas/007)",
+      "fecha": "2026-12-17",
+      "pdf": {
+        "sha256": "9e4e4e2b91a4612922690fdc34acbc678480d56102f6c1d501ac0395bea710d4",
+        "bytes": 551145,
+        "etag": null,
+        "last_modified": "Fri, 20 Feb 2026 18:52:56 GMT"
+      },
+      "extractor": "46c2b0ee3f3693c9"
     },
     {
       "clave": "chiapas/ley-del-sistema-anticorrupcion",
@@ -2096,8 +2194,8 @@
         "etag": null,
         "last_modified": "Fri, 01 Aug 2025 17:39:53 GMT"
       },
-      "extractor": "92e3e534da738efa",
-      "extractor_sha": "feccce840bd7484acf384062ab8068d78cf56eb5",
+      "extractor": "46c2b0ee3f3693c9",
+      "extractor_sha": "8cfc0807b0d34f8dd4a1a820842e49c7bd8719d3",
       "alta": {
         "fecha": "2026-12-10",
         "via": "limpia"
@@ -3563,8 +3661,8 @@
         "etag": "\"12a5b3-61f09c2dde162\"",
         "last_modified": "Tue, 06 Aug 2024 20:37:24 GMT"
       },
-      "extractor": "92e3e534da738efa",
-      "extractor_sha": "feccce840bd7484acf384062ab8068d78cf56eb5",
+      "extractor": "46c2b0ee3f3693c9",
+      "extractor_sha": "8cfc0807b0d34f8dd4a1a820842e49c7bd8719d3",
       "alta": {
         "fecha": "2026-12-05",
         "via": "limpia"
