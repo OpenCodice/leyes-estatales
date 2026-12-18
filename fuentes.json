@@ -42,8 +42,8 @@
         "etag": "\"1fa4ac-65721cb8ad0cf\"",
         "last_modified": "Tue, 21 Jul 2026 16:48:40 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "revision_pendiente": {
         "fecha": "2026-11-18",
         "motivo": "La revisión completa contra el PDF encontró defectos de extracción: 111: la palabra «Derogado», que en el PDF está en renglón propio como anotación tras el primer párrafo, quedó pegada al final de ese párrafo («…denominado Dirección Distrital. Derogado») como si fuera text Sin arreglo automático tras 3 intentos: se reintenta cuando cambie su PDF.",
@@ -91,8 +91,8 @@
         "etag": "\"1bb87f-65ca0c2fe416f\"",
         "last_modified": "Tue, 29 Sep 2026 15:23:16 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "revision_pendiente": {
         "fecha": "2026-11-18",
         "motivo": "La revisión completa contra el PDF encontró defectos de extracción: 135-ter: absorbió al artículo siguiente: al final quedó «(SIC) 135 QUÁTER.- Este delito se considerará tentativa de feminicidio, cuando las lesiones cometidas contra la mujer provoquen:» con sus fracciones I y; 148-ter: la nota «Capitulo Adicionado G.O. CDMX 23/08/24» (pág. 53), que anota el encabezado del Capítulo VII «Transfeminicidio», quedó como último párrafo del artículo; 148-quater: el texto empieza con «– Se deroga.»: el guion es del separador del rótulo del PDF («Artículo 148.- Quáter. – Se deroga.») y quedó dentro del párrafo; 182: la última línea del encabezado del Título Sexto («CAPACIDAD DE RESISTIR LA CONDUCTA.», pág. 66) quedó como último párrafo del artículo; 209-ter: el primer párrafo empieza con «– Al que, mediante violencia…»: el guion es del separador del rótulo del PDF («ARTÍCULO 209 TER. – Al que…») y quedó en el texto (y 1 más) Sin arreglo automático tras 3 intentos: se reintenta cuando cambie su PDF.",
@@ -153,8 +153,8 @@
         "etag": "\"c87ff-65ca0ee08df0f\"",
         "last_modified": "Tue, 29 Sep 2026 15:35:18 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-11-17",
         "via": "limpia"
@@ -203,8 +203,8 @@
         "etag": "\"b67fc-6573b9fabc58f\"",
         "last_modified": "Wed, 22 Jul 2026 23:37:33 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-11-17",
         "via": "limpia"
@@ -240,8 +240,8 @@
         "etag": null,
         "last_modified": "Thu, 22 May 2025 21:28:18 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-12-18",
         "via": "limpia"
@@ -313,7 +313,7 @@
         "etag": null,
         "last_modified": "Tue, 16 Dec 2025 20:36:57 GMT"
       },
-      "extractor": "8b928b9856b88218"
+      "extractor": "c867e274a8a9794b"
     },
     {
       "clave": "chiapas/codigo-penal",
@@ -382,8 +382,8 @@
         "etag": null,
         "last_modified": "Fri, 07 Aug 2026 17:49:34 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-12-16",
         "via": "limpia"
@@ -431,8 +431,8 @@
         "etag": null,
         "last_modified": "Mon, 13 Jul 2026 21:44:14 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-12-17",
         "via": "limpia"
@@ -481,8 +481,8 @@
         "etag": null,
         "last_modified": "Thu, 17 Sep 2026 20:57:22 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-12-16",
         "via": "limpia"
@@ -506,8 +506,8 @@
         "etag": null,
         "last_modified": "Mon, 24 Aug 2026 16:10:42 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-12-16",
         "via": "limpia"
@@ -556,8 +556,8 @@
         "etag": null,
         "last_modified": "Tue, 26 Sep 2023 18:17:56 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-12-16",
         "via": "limpia"
@@ -581,8 +581,8 @@
         "etag": null,
         "last_modified": "Fri, 24 Nov 2023 19:45:33 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-12-17",
         "via": "limpia"
@@ -656,7 +656,7 @@
         "etag": null,
         "last_modified": "Thu, 26 Nov 2026 19:57:09 GMT"
       },
-      "extractor": "8b928b9856b88218"
+      "extractor": "c867e274a8a9794b"
     },
     {
       "clave": "chiapas/ley-de-transparencia-y-acceso-a-la-informacion-publica",
@@ -676,8 +676,8 @@
         "etag": null,
         "last_modified": "Mon, 13 Jul 2026 21:29:40 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-12-16",
         "via": "limpia"
@@ -726,8 +726,8 @@
         "etag": null,
         "last_modified": "Fri, 20 Feb 2026 18:52:56 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-12-18",
         "via": "limpia"
@@ -751,8 +751,8 @@
         "etag": null,
         "last_modified": "Tue, 04 Jan 2022 17:28:09 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-12-16",
         "via": "limpia"
@@ -825,8 +825,8 @@
         "etag": null,
         "last_modified": "Wed, 29 Oct 2025 20:56:17 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-12-16",
         "via": "limpia"
@@ -874,7 +874,7 @@
         "etag": null,
         "last_modified": "Thu, 09 Jul 2026 21:41:08 GMT"
       },
-      "extractor": "8b928b9856b88218"
+      "extractor": "c867e274a8a9794b"
     },
     {
       "clave": "guanajuato/codigo-civil",
@@ -1058,8 +1058,8 @@
         "etag": "\"530f961715bf7058daed177b527263de\"",
         "last_modified": "Fri, 15 May 2026 22:29:07 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-11-20",
         "via": "limpia"
@@ -1083,8 +1083,8 @@
         "etag": "\"450a7552cd0a5834e821a9db3d204c4a\"",
         "last_modified": "Tue, 13 Aug 2024 02:05:34 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-11-19",
         "via": "limpia"
@@ -1158,8 +1158,8 @@
         "etag": "\"cbf8037a01775c474430eea9f587773e\"",
         "last_modified": "Thu, 20 Aug 2026 18:20:59 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-11-20",
         "via": "limpia"
@@ -1208,8 +1208,8 @@
         "etag": "\"e6e0d6ca6d334d2048dbc391dd346655\"",
         "last_modified": "Fri, 15 Aug 2025 17:40:09 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-11-20",
         "via": "limpia"
@@ -1282,8 +1282,8 @@
         "etag": "\"2b0aa81ffd2de47004446415bc2a7972\"",
         "last_modified": "Thu, 04 Jun 2026 17:22:49 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-11-20",
         "via": "limpia"
@@ -1307,8 +1307,8 @@
         "etag": "\"c99ca70ab10faa60c2b55b804ce7df27\"",
         "last_modified": "Fri, 15 Dec 2023 15:50:33 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-11-19",
         "via": "limpia"
@@ -1332,8 +1332,8 @@
         "etag": "\"cbe6b3e41621fd3a7ea43bbe636b8488\"",
         "last_modified": "Mon, 23 Nov 2026 16:22:19 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-12-05",
         "via": "limpia"
@@ -1382,8 +1382,8 @@
         "etag": "\"741be056bc7bdd1:0\"",
         "last_modified": "Tue, 24 Nov 2026 02:34:33 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-11-17",
         "via": "limpia"
@@ -1431,8 +1431,8 @@
         "etag": "\"111c8cb6a51dd1:0\"",
         "last_modified": "Wed, 30 Sep 2026 18:37:14 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-11-17",
         "via": "limpia"
@@ -1456,7 +1456,7 @@
         "etag": "\"199c6d722f8cdd1:0\"",
         "last_modified": "Tue, 15 Dec 2026 00:58:50 GMT"
       },
-      "extractor": "cd523a0f0ba0e175"
+      "extractor": "c867e274a8a9794b"
     },
     {
       "clave": "jalisco/ley-organica-del-poder-ejecutivo",
@@ -1501,8 +1501,8 @@
         "etag": "\"c1dc9f802e5cdd1:0\"",
         "last_modified": "Wed, 14 Oct 2026 22:51:08 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -1563,8 +1563,8 @@
         "etag": "\"2760b-62f2745448ab2\"",
         "last_modified": "Thu, 27 Feb 2025 22:32:52 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -1687,8 +1687,8 @@
         "etag": "\"10b255-64cb86823cd6b\"",
         "last_modified": "Wed, 11 Mar 2026 04:52:45 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-11-20",
         "via": "limpia"
@@ -1712,8 +1712,8 @@
         "etag": "\"42031-5d4b1836e737a\"",
         "last_modified": "Mon, 03 Jan 2022 18:16:02 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -1737,8 +1737,8 @@
         "etag": "\"819f3-6435aab2caed8\"",
         "last_modified": "Wed, 12 Nov 2025 00:15:58 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-11-20",
         "via": "limpia"
@@ -1861,8 +1861,8 @@
         "etag": "\"5f0f0-65ab557652484\"",
         "last_modified": "Sat, 05 Sep 2026 05:06:02 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -1886,8 +1886,8 @@
         "etag": "\"2ba14-62f26d36c7f78\"",
         "last_modified": "Thu, 27 Feb 2025 22:01:02 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -1911,8 +1911,8 @@
         "etag": "\"a3f45-65d2d4348484e\"",
         "last_modified": "Tue, 06 Oct 2026 15:00:43 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -1961,8 +1961,8 @@
         "etag": "\"edfc6-5dd808613617d\"",
         "last_modified": "Mon, 25 Apr 2022 20:35:58 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -1986,8 +1986,8 @@
         "etag": "\"46699-62cb5756b26ee\"",
         "last_modified": "Mon, 27 Jan 2025 19:55:30 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -2011,8 +2011,8 @@
         "etag": "\"19bb0-6557a65af3bfa\"",
         "last_modified": "Tue, 30 Jun 2026 15:40:40 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -2036,8 +2036,8 @@
         "etag": "\"ff06c-5fcf48b76132e\"",
         "last_modified": "Wed, 31 May 2023 03:02:05 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -2086,7 +2086,7 @@
         "etag": "\"73253-6623df33b9f26\"",
         "last_modified": "Thu, 10 Dec 2026 02:01:13 GMT"
       },
-      "extractor": "8b928b9856b88218"
+      "extractor": "c867e274a8a9794b"
     },
     {
       "clave": "nuevo-leon/ley-organica-del-poder-judicial",
@@ -2106,8 +2106,8 @@
         "etag": "\"634d6-5dfdbe16e545c\"",
         "last_modified": "Wed, 25 May 2022 20:25:56 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -2131,8 +2131,8 @@
         "etag": "\"6f779-653c6d4c6ae61\"",
         "last_modified": "Tue, 09 Jun 2026 00:01:38 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -2235,10 +2235,10 @@
         "sha256": "e7232b71e63c2a996ffdac8dbf8e508362fe4cd7d887cd0efb8669801f16e061",
         "bytes": 1211462,
         "etag": null,
-        "last_modified": null
+        "last_modified": "Fri, 01 Aug 2025 17:39:53 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-12-10",
         "via": "limpia"
@@ -2254,7 +2254,7 @@
       "indice": "https://ojp.puebla.gob.mx/legislacion-del-estado/itemlist/search?searchword=C%C3%B3digo+Fiscal+Municipal",
       "url": "https://ojp.puebla.gob.mx/media/k2/attachments/Codigo_Fiscal_Municipal_del_Estado_de_Puebla_16012017.pdf",
       "estado": "excluida",
-      "motivo": "La revisión completa contra el PDF encontró defectos de extracción: 019: el pie de página «1 Fracción reformada el 29/dic/2006» (texto del pie de la pág. 14, con su número) quedó como párrafo en cursiva «_1 Fracción reformada el 29/dic/2006_» en medio del artículo, entre e; 033: el pie de página «2 Fracción reformada el 29/dic/2006» (al pie de la pág. 22, a media lectura del artículo) quedó como último párrafo en cursiva del artículo, con su número, y fuera del lugar donde ap; 072: pies «3 Fracción reformada el 16/ene/2017.» y «4 Fracción reformada el 16/ene/2017.» (pie de la pág. 40) colados como párrafos en cursiva tras las fracciones I y II; el marcador volado se perdió del t; 074: pie «5 Artículo reformado el 16/ene/2017.» colado como último párrafo en cursiva; 076: pie «6 Artículo reformado el 16/ene/2017.» colado como último párrafo en cursiva (y 5 más)",
+      "motivo": "La revisión completa contra el PDF encontró defectos de extracción: 019: el pie de página «1 Fracción reformada el 29/dic/2006» (texto del pie de la pág. 14, con su número) quedó como párrafo en cursiva «_1 Fracción reformada el 29/dic/2006_» en medio del artículo, entre e; 033: el pie de página «2 Fracción reformada el 29/dic/2006» (al pie de la pág. 22, a media lectura del artículo) quedó como último párrafo en cursiva del artículo, con su número, y fuera del lugar donde ap; 072: pies «3 Fracción reformada el 16/ene/2017.» y «4 Fracción reformada el 16/ene/2017.» (pie de la pág. 40) colados como párrafos en cursiva tras las fracciones I y II; el marcador volado se perdió del t; 074: pie «5 Artículo reformado el 16/ene/2017.» colado como último párrafo en cursiva; 076: pie «6 Artículo reformado el 16/ene/2017.» colado como último párrafo en cursiva (y 5 más) Sin arreglo automático tras 3 intentos: se reintenta cuando cambie su PDF.",
       "fecha": "2026-12-18",
       "pdf": {
         "sha256": "2a8b3b97e97c093d74ce17d85288f5cc8be589e5fb43cf5680e4667a8efbd522",
@@ -2262,7 +2262,11 @@
         "etag": null,
         "last_modified": "Mon, 08 Nov 2021 20:52:23 GMT"
       },
-      "extractor": "cd523a0f0ba0e175"
+      "extractor": "c867e274a8a9794b",
+      "reparacion": {
+        "intentos": 3,
+        "agotada": true
+      }
     },
     {
       "clave": "puebla/codigo-penal",
@@ -2300,10 +2304,10 @@
         "sha256": "4ec47b7890b969d7bdd9aadde8e8311256544f152cb3e963e4a762239ab48be7",
         "bytes": 437489,
         "etag": null,
-        "last_modified": null
+        "last_modified": "Wed, 17 Jul 2024 22:16:55 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-12-11",
         "via": "limpia"
@@ -2499,10 +2503,10 @@
         "sha256": "348d34c536fc23c9b288fc041c76ac616b5c320c1375fefe8819b83746fa466e",
         "bytes": 666454,
         "etag": null,
-        "last_modified": null
+        "last_modified": "Mon, 20 Apr 2026 16:21:25 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-12-09",
         "via": "limpia"
@@ -2544,10 +2548,10 @@
         "sha256": "6c2b426bcedaddab71106300c9f02aa6110772233d3fd76696603b21bc3d11a6",
         "bytes": 433580,
         "etag": null,
-        "last_modified": null
+        "last_modified": "Mon, 20 Apr 2026 20:29:11 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-12-10",
         "via": "limpia"
@@ -2569,10 +2573,10 @@
         "sha256": "7a21baecfe2d02e5d019954d82350c26d632b453396b1455edf87f94751a58b4",
         "bytes": 1232336,
         "etag": null,
-        "last_modified": null
+        "last_modified": "Thu, 29 Oct 2026 18:30:05 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-12-10",
         "via": "limpia"
@@ -2596,8 +2600,8 @@
         "etag": "\"11fa50-639f9262ce875\"",
         "last_modified": "Tue, 15 Jul 2025 15:08:30 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -2669,8 +2673,8 @@
         "etag": "\"11096e-639f9260de6df\"",
         "last_modified": "Tue, 15 Jul 2025 15:08:28 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -2767,8 +2771,8 @@
         "etag": "\"60de3-639fa4d395d3a\"",
         "last_modified": "Tue, 15 Jul 2025 16:31:00 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -2792,8 +2796,8 @@
         "etag": "\"49ae5-6509c1fd75c83\"",
         "last_modified": "Wed, 29 Apr 2026 16:48:59 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -2866,8 +2870,8 @@
         "etag": "\"31503-639fa4ce6a921\"",
         "last_modified": "Tue, 15 Jul 2025 16:30:55 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -2891,8 +2895,8 @@
         "etag": "\"40f77-639fa4cf0da88\"",
         "last_modified": "Tue, 15 Jul 2025 16:30:55 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -2916,8 +2920,8 @@
         "etag": "\"44f12-6509c3d013376\"",
         "last_modified": "Wed, 29 Apr 2026 16:57:08 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -2941,8 +2945,8 @@
         "etag": "\"ccaf1-639fa4d02ad15\"",
         "last_modified": "Tue, 15 Jul 2025 16:30:56 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-11-17",
         "via": "limpia"
@@ -2966,8 +2970,8 @@
         "etag": "\"a2c5e-639fa4d0acb3a\"",
         "last_modified": "Tue, 15 Jul 2025 16:30:57 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -3235,8 +3239,8 @@
         "etag": null,
         "last_modified": null
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-12-04",
         "via": "limpia"
@@ -3260,8 +3264,8 @@
         "etag": null,
         "last_modified": null
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-12-05",
         "via": "limpia"
@@ -3406,8 +3410,8 @@
         "etag": "\"2465f2-61eb53d1c3b78\"",
         "last_modified": "Fri, 02 Aug 2024 15:47:03 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-11-30",
         "via": "limpia"
@@ -3431,8 +3435,8 @@
         "etag": "\"186864-63b02598b5c75\"",
         "last_modified": "Mon, 28 Jul 2025 19:32:18 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-11-30",
         "via": "limpia"
@@ -3456,8 +3460,8 @@
         "etag": "\"17434e-60e107b5d1414\"",
         "last_modified": "Wed, 03 Jan 2024 20:30:12 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-11-25",
         "via": "limpia"
@@ -3481,8 +3485,8 @@
         "etag": "\"25c46d-65e720d30f95b\"",
         "last_modified": "Thu, 22 Oct 2026 18:30:00 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-11-30",
         "via": "limpia"
@@ -3506,8 +3510,8 @@
         "etag": "\"140e7e-653c0d68ad4d5\"",
         "last_modified": "Mon, 08 Jun 2026 16:52:38 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-12-05",
         "via": "limpia"
@@ -3629,8 +3633,8 @@
         "etag": "\"c3bc0-64989deb6c638\"",
         "last_modified": "Thu, 29 Jan 2026 17:05:56 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-12-04",
         "via": "limpia"
@@ -3654,8 +3658,8 @@
         "etag": "\"819c7-653c0f504af0e\"",
         "last_modified": "Mon, 08 Jun 2026 17:01:09 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-11-30",
         "via": "limpia"
@@ -3679,8 +3683,8 @@
         "etag": "\"b6831-60fcaa7c0070b\"",
         "last_modified": "Thu, 25 Jan 2024 20:02:12 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-12-05",
         "via": "limpia"
@@ -3704,8 +3708,8 @@
         "etag": "\"12a5b3-61f09c2dde162\"",
         "last_modified": "Tue, 06 Aug 2024 20:37:24 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-12-05",
         "via": "limpia"
@@ -3754,8 +3758,8 @@
         "etag": "\"647d6-5aece7a9ecf42\"",
         "last_modified": "Tue, 08 Sep 2020 14:52:07 GMT"
       },
-      "extractor": "8b928b9856b88218",
-      "extractor_sha": "d657ef7e514005d42739cc2f11533c62aa5c39da",
+      "extractor": "c867e274a8a9794b",
+      "extractor_sha": "c99d1b6e88f26f23a94b94683e028ca8ba163d6f",
       "alta": {
         "fecha": "2026-11-30",
         "via": "limpia"
