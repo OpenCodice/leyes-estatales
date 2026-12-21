@@ -1,6 +1,6 @@
 {
   "fuente": "Periódico Oficial del Estado de Quintana Roo — Congreso del Estado de Quintana Roo",
-  "version": "2026-06-22",
+  "version": "2026-12-08",
   "articulos": [
     {
       "clave": "001",
@@ -487,8 +487,8 @@
       "etiqueta": "Artículo 31",
       "titulo": "TÍTULO SEGUNDO",
       "capitulo": "CAPITULO II",
-      "ultima_reforma": "2025-08-18",
-      "num_reformas": 8,
+      "ultima_reforma": "2026-12-08",
+      "num_reformas": 9,
       "reformas": [
         "1975-01-13",
         "2013-02-21",
@@ -497,7 +497,8 @@
         "2021-07-11",
         "2023-11-24",
         "2025-03-19",
-        "2025-08-18"
+        "2025-08-18",
+        "2026-12-08"
       ],
       "archivo": "articulos/031.md"
     },
