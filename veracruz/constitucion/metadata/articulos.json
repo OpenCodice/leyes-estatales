@@ -1,6 +1,6 @@
 {
   "fuente": "Gaceta Oficial del Estado de Veracruz — H. Congreso del Estado de Veracruz",
-  "version": "2026-12-04",
+  "version": "2026-12-17",
   "articulos": [
     {
       "clave": "001",
@@ -23,9 +23,11 @@
       "etiqueta": "Artículo 2",
       "titulo": "TÍTULO PRIMERO",
       "capitulo": "CAPÍTULO I",
-      "ultima_reforma": null,
-      "num_reformas": 0,
-      "reformas": [],
+      "ultima_reforma": "2026-12-17",
+      "num_reformas": 1,
+      "reformas": [
+        "2026-12-17"
+      ],
       "archivo": "articulos/002.md"
     },
     {
