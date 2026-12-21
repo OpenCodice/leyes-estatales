@@ -1,6 +1,6 @@
 {
   "fuente": "Periódico Oficial del Gobierno del Estado de Durango — H. Congreso del Estado de Durango",
-  "version": "2026-05-31",
+  "version": "2026-11-26",
   "articulos": [
     {
       "clave": "001",
@@ -774,10 +774,11 @@
       "etiqueta": "Artículo 59",
       "titulo": "TÍTULO TERCERO",
       "capitulo": "CAPÍTULO III",
-      "ultima_reforma": "2022-02-06",
-      "num_reformas": 1,
+      "ultima_reforma": "2026-11-26",
+      "num_reformas": 2,
       "reformas": [
-        "2022-02-06"
+        "2022-02-06",
+        "2026-11-26"
       ],
       "archivo": "articulos/059.md"
     },
@@ -1101,8 +1102,8 @@
       "etiqueta": "Artículo 82",
       "titulo": "TÍTULO CUARTO",
       "capitulo": "CAPÍTULO IV",
-      "ultima_reforma": "2025-12-11",
-      "num_reformas": 8,
+      "ultima_reforma": "2026-11-26",
+      "num_reformas": 9,
       "reformas": [
         "2017-01-26",
         "2017-03-16",
@@ -1111,7 +1112,8 @@
         "2022-10-30",
         "2024-09-12",
         "2024-11-21",
-        "2025-12-11"
+        "2025-12-11",
+        "2026-11-26"
       ],
       "archivo": "articulos/082.md"
     },
@@ -1481,12 +1483,13 @@
       "etiqueta": "Artículo 107",
       "titulo": "TÍTULO CUARTO",
       "capitulo": "CAPÍTULO VI",
-      "ultima_reforma": "2024-12-03",
-      "num_reformas": 3,
+      "ultima_reforma": "2026-11-26",
+      "num_reformas": 4,
       "reformas": [
         "2022-05-24",
         "2024-11-21",
-        "2024-12-03"
+        "2024-12-03",
+        "2026-11-26"
       ],
       "archivo": "articulos/107.md"
     },
@@ -1497,11 +1500,12 @@
       "etiqueta": "Artículo 108",
       "titulo": "TÍTULO CUARTO",
       "capitulo": "CAPÍTULO VI",
-      "ultima_reforma": "2024-12-03",
-      "num_reformas": 2,
+      "ultima_reforma": "2026-11-26",
+      "num_reformas": 3,
       "reformas": [
         "2024-11-21",
-        "2024-12-03"
+        "2024-12-03",
+        "2026-11-26"
       ],
       "archivo": "articulos/108.md"
     },
@@ -1745,10 +1749,11 @@
       "etiqueta": "Artículo 124",
       "titulo": "TÍTULO CUARTO",
       "capitulo": "CAPITULO VII",
-      "ultima_reforma": "2024-11-21",
-      "num_reformas": 1,
+      "ultima_reforma": "2026-11-26",
+      "num_reformas": 2,
       "reformas": [
-        "2024-11-21"
+        "2024-11-21",
+        "2026-11-26"
       ],
       "archivo": "articulos/124.md"
     },
@@ -1759,11 +1764,12 @@
       "etiqueta": "Artículo 125",
       "titulo": "TÍTULO CUARTO",
       "capitulo": "CAPITULO VII",
-      "ultima_reforma": "2024-11-21",
-      "num_reformas": 2,
+      "ultima_reforma": "2026-11-26",
+      "num_reformas": 3,
       "reformas": [
         "2022-05-24",
-        "2024-11-21"
+        "2024-11-21",
+        "2026-11-26"
       ],
       "archivo": "articulos/125.md"
     },
@@ -1830,12 +1836,13 @@
       "etiqueta": "Artículo 129 Bis",
       "titulo": "TÍTULO CUARTO",
       "capitulo": "CAPITULO VII",
-      "ultima_reforma": "2026-04-13",
-      "num_reformas": 3,
+      "ultima_reforma": "2026-11-26",
+      "num_reformas": 4,
       "reformas": [
         "2024-11-21",
         "2026-03-23",
-        "2026-04-13"
+        "2026-04-13",
+        "2026-11-26"
       ],
       "archivo": "articulos/129-bis.md"
     },
@@ -2578,13 +2585,14 @@
       "etiqueta": "Artículo 175",
       "titulo": "TÍTULO SÉPTIMO",
       "capitulo": "CAPÍTULO III",
-      "ultima_reforma": "2024-09-12",
-      "num_reformas": 4,
+      "ultima_reforma": "2026-11-26",
+      "num_reformas": 5,
       "reformas": [
         "2017-03-16",
         "2017-06-29",
         "2019-02-28",
-        "2024-09-12"
+        "2024-09-12",
+        "2026-11-26"
       ],
       "archivo": "articulos/175.md"
     },
