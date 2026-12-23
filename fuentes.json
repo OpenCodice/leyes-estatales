@@ -1558,8 +1558,8 @@
         "etag": "\"55c8964f789dd1:0\"",
         "last_modified": "Fri, 11 Dec 2026 00:33:58 GMT"
       },
-      "extractor": "4787a5b99ecc4150",
-      "extractor_sha": "0e10c1edfeaa3b2b48c16540b4643b8f4cdc988a",
+      "extractor": "fd5f1d9f62baebc4",
+      "extractor_sha": "600ba122e8b9040e27ed28d7c1f1cb7e717c854b",
       "alta": {
         "fecha": "2026-11-17",
         "via": "limpia"
@@ -1573,9 +1573,17 @@
       "parser": "articulado",
       "medio": "Periódico Oficial del Gobierno Constitucional del Estado de Michoacán de Ocampo",
       "indice": "http://congresomich.gob.mx/leyes/",
+      "url": "http://congresomich.gob.mx/file/CODIGO-CIVIL-REF-26-DE-SEPT-2022.pdf",
       "estado": "excluida",
-      "motivo": "El encabezado del Título Cuarto («I. Efectos de las obligaciones entre las partes») queda pegado al final del artículo 1226.",
-      "fecha": "2026-12-23"
+      "motivo": "1 unidades no reproducen el PDF (michoacan/codigo-civil/1226)",
+      "fecha": "2026-12-23",
+      "pdf": {
+        "sha256": "43ab42caa1c8fbf61d262bbbc8a6074d062ce6fe9cb320b3c78a466f09611ca6",
+        "bytes": 1440556,
+        "etag": "\"15fb2c-5ead741e20f10\"",
+        "last_modified": "Wed, 12 Oct 2022 14:32:07 GMT"
+      },
+      "extractor": "fd5f1d9f62baebc4"
     },
     {
       "clave": "michoacan/codigo-de-desarrollo-urbano",
@@ -1650,9 +1658,17 @@
       "parser": "articulado",
       "medio": "Periódico Oficial del Gobierno Constitucional del Estado de Michoacán de Ocampo",
       "indice": "http://congresomich.gob.mx/leyes/",
+      "url": "http://congresomich.gob.mx/file/C%C3%93DIGO-ELECTORAL-REF-12-DE-JUNIO-DE-2023.pdf",
       "estado": "excluida",
-      "motivo": "Un cuadro de integrantes al final del artículo 350 («Ayuntamientos 112 56 28») queda como encabezado pegado.",
-      "fecha": "2026-12-23"
+      "motivo": "1 unidades no reproducen el PDF (michoacan/codigo-electoral/350)",
+      "fecha": "2026-12-23",
+      "pdf": {
+        "sha256": "fbd63003690c06826812b9c89d4a02d00ab4d9b7846631d71b7c997a3e93904e",
+        "bytes": 1332200,
+        "etag": "\"1453e8-6017cf53f79a2\"",
+        "last_modified": "Thu, 27 Jul 2023 19:27:42 GMT"
+      },
+      "extractor": "fd5f1d9f62baebc4"
     },
     {
       "clave": "michoacan/codigo-familiar",
@@ -1732,9 +1748,92 @@
       "parser": "articulado",
       "medio": "Periódico Oficial del Gobierno Constitucional del Estado de Michoacán de Ocampo",
       "indice": "http://congresomich.gob.mx/leyes/",
+      "url": "http://congresomich.gob.mx/file/C%C3%93DIGO-PENAL-REF-30-DE-MARZO-DE-2023.pdf",
       "estado": "excluida",
-      "motivo": "El PDF pone el nombre del delito junto al número («Artículo 119. Homicidio de persona menor de edad») y la extracción lo omite en 23 artículos.",
-      "fecha": "2026-12-23"
+      "motivo": "21 unidades no reproducen el PDF (michoacan/codigo-penal/119, michoacan/codigo-penal/120, michoacan/codigo-penal/122, michoacan/codigo-penal/167-bis, michoacan/codigo-penal/170)",
+      "fecha": "2026-12-23",
+      "pdf": {
+        "sha256": "1cddec3dede405af12caa13bc9326af718b8a57d766387d6f6559a529567ce95",
+        "bytes": 953851,
+        "etag": "\"e8dfb-6017cfe752770\"",
+        "last_modified": "Thu, 27 Jul 2023 19:30:16 GMT"
+      },
+      "extractor": "fd5f1d9f62baebc4"
+    },
+    {
+      "clave": "michoacan/ley-de-hacienda",
+      "etiqueta": "Ley de Hacienda del Estado de Michoacán de Ocampo",
+      "sigla": "LH Mich",
+      "tipo": "ley",
+      "parser": "articulado",
+      "medio": "Periódico Oficial del Gobierno Constitucional del Estado de Michoacán de Ocampo",
+      "indice": "http://congresomich.gob.mx/leyes/",
+      "url": "http://congresomich.gob.mx/file/LEY-DE-HACIENDA-DEL-ESTADO-22-DE-DIC-2022.pdf",
+      "estado": "incluida",
+      "version": "2022-12-22",
+      "unidades": 84,
+      "pdf": {
+        "sha256": "45eed985b288030b984f477739150a2951344561a364f9bad3f527d0d3a61edf",
+        "bytes": 276735,
+        "etag": "\"438ff-5f940a891ae0e\"",
+        "last_modified": "Fri, 14 Apr 2023 00:09:44 GMT"
+      },
+      "extractor": "fd5f1d9f62baebc4",
+      "extractor_sha": "600ba122e8b9040e27ed28d7c1f1cb7e717c854b",
+      "alta": {
+        "fecha": "2026-12-23",
+        "via": "limpia"
+      }
+    },
+    {
+      "clave": "michoacan/ley-de-salud",
+      "etiqueta": "Ley de Salud del Estado de Michoacán de Ocampo",
+      "sigla": "LS Mich",
+      "tipo": "ley",
+      "parser": "articulado",
+      "medio": "Periódico Oficial del Gobierno Constitucional del Estado de Michoacán de Ocampo",
+      "indice": "http://congresomich.gob.mx/leyes/",
+      "url": "http://congresomich.gob.mx/file/LEY-DE-SALUD-DEL-ESTADO-REF-21-DE-ABRIL-DE-2023.pdf",
+      "estado": "incluida",
+      "version": "2023-04-21",
+      "unidades": 282,
+      "pdf": {
+        "sha256": "2ae71ae20e8bbac8d4d9f862d0869960655e806be4bf5c3285bdb5ff66b3b338",
+        "bytes": 476194,
+        "etag": "\"74422-6017dd9ba3c77\"",
+        "last_modified": "Thu, 27 Jul 2023 20:31:35 GMT"
+      },
+      "extractor": "fd5f1d9f62baebc4",
+      "extractor_sha": "600ba122e8b9040e27ed28d7c1f1cb7e717c854b",
+      "alta": {
+        "fecha": "2026-12-23",
+        "via": "limpia"
+      }
+    },
+    {
+      "clave": "michoacan/ley-de-transparencia-acceso-a-la-informacion-publica-y-proteccion-de-datos-personales",
+      "etiqueta": "Ley de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Michoacán de Ocampo",
+      "sigla": "LTAIP Mich",
+      "tipo": "ley",
+      "parser": "articulado",
+      "medio": "Periódico Oficial del Gobierno Constitucional del Estado de Michoacán de Ocampo",
+      "indice": "http://congresomich.gob.mx/leyes/",
+      "url": "http://congresomich.gob.mx/file/LEY-DE-TRANSPARENCIA-ACCESO-A-LA-INFORMACI%C3%93N-P%C3%9ABLICA-Y-PROTECCI%C3%93N-DE-DATOS-PERSONALES-REF-25-DE-JULIO-DE-2023.pdf",
+      "estado": "incluida",
+      "version": "2023-07-25",
+      "unidades": 172,
+      "pdf": {
+        "sha256": "6b5e695eebe42fe9cbc6af22dc1360d6c2c95e3937eaaf0356af5306da7e12c6",
+        "bytes": 448055,
+        "etag": "\"6d637-6051797bd2994\"",
+        "last_modified": "Mon, 11 Sep 2023 16:12:28 GMT"
+      },
+      "extractor": "fd5f1d9f62baebc4",
+      "extractor_sha": "600ba122e8b9040e27ed28d7c1f1cb7e717c854b",
+      "alta": {
+        "fecha": "2026-12-23",
+        "via": "limpia"
+      }
     },
     {
       "clave": "michoacan/ley-organica-de-la-administracion-publica",
@@ -1844,9 +1943,17 @@
       "parser": "articulado",
       "medio": "Periódico Oficial del Gobierno Constitucional del Estado de Michoacán de Ocampo",
       "indice": "http://congresomich.gob.mx/leyes/",
+      "url": "http://congresomich.gob.mx/file/LEY-ORG%C3%81NICA-MUNICIPAL-DEL-ESTADO-REF-8-DE-AGOSTO-DE-2023.pdf",
       "estado": "excluida",
-      "motivo": "La lista de municipios y cabeceras del artículo 3 queda como encabezado pegado.",
-      "fecha": "2026-12-23"
+      "motivo": "1 unidades no reproducen el PDF (michoacan/ley-organica-municipal/003)",
+      "fecha": "2026-12-23",
+      "pdf": {
+        "sha256": "9d8090f11c27c08cfe884dd3503042b60438ede870db71f181b778cac19c280a",
+        "bytes": 826105,
+        "etag": "\"c9af9-60327ab909454\"",
+        "last_modified": "Fri, 18 Aug 2023 00:32:57 GMT"
+      },
+      "extractor": "fd5f1d9f62baebc4"
     },
     {
       "clave": "michoacan/ley-organica-y-de-procedimientos-del-congreso",
@@ -1856,9 +1963,17 @@
       "parser": "articulado",
       "medio": "Periódico Oficial del Gobierno Constitucional del Estado de Michoacán de Ocampo",
       "indice": "http://congresomich.gob.mx/leyes/",
+      "url": "http://congresomich.gob.mx/file/LEY-ORGANICA-Y-DE-PROCEDIMIENTOS-DEL-CONGRESO-DEL-ESTAD-REF-26-DE-JULIO-DE-2023.pdf",
       "estado": "excluida",
-      "motivo": "Los nombres de capítulos derogados («Del Consejo Consultivo») quedan pegados al final de los artículos 150, 198 y 200.",
-      "fecha": "2026-12-23"
+      "motivo": "3 unidades no reproducen el PDF (michoacan/ley-organica-y-de-procedimientos-del-congreso/150, michoacan/ley-organica-y-de-procedimientos-del-congreso/198, michoacan/ley-organica-y-de-procedimientos-del-congreso/200)",
+      "fecha": "2026-12-23",
+      "pdf": {
+        "sha256": "4c48a89f7eafe024ffd736b32aadef95bfb8dbf48341d84a3cdb5061ca35318a",
+        "bytes": 945447,
+        "etag": "\"e6d27-60327945b3eb0\"",
+        "last_modified": "Fri, 18 Aug 2023 00:26:27 GMT"
+      },
+      "extractor": "fd5f1d9f62baebc4"
     },
     {
       "clave": "nuevo-leon/codigo-civil",
@@ -2547,8 +2662,8 @@
         "etag": null,
         "last_modified": "Mon, 08 Nov 2021 20:41:05 GMT"
       },
-      "extractor": "4787a5b99ecc4150",
-      "extractor_sha": "0e10c1edfeaa3b2b48c16540b4643b8f4cdc988a",
+      "extractor": "fd5f1d9f62baebc4",
+      "extractor_sha": "600ba122e8b9040e27ed28d7c1f1cb7e717c854b",
       "alta": {
         "fecha": "2026-12-10",
         "via": "limpia"
@@ -2794,8 +2909,8 @@
         "etag": null,
         "last_modified": "Tue, 06 Aug 2024 18:10:37 GMT"
       },
-      "extractor": "4787a5b99ecc4150",
-      "extractor_sha": "0e10c1edfeaa3b2b48c16540b4643b8f4cdc988a",
+      "extractor": "fd5f1d9f62baebc4",
+      "extractor_sha": "600ba122e8b9040e27ed28d7c1f1cb7e717c854b",
       "alta": {
         "fecha": "2026-12-19",
         "via": "limpia"
