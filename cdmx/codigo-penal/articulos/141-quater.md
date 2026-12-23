@@ -30,4 +30,4 @@ Se equipara a la administración subrepticia de sustancias y se sancionara con l
 
 Este delito se perseguirá de oficio.
 
-_Articulo adicionado con sus fracciones G.O. CDMX 30/05/25_
+_Artículo adicionado G.O. CDMX 30/05/25_
