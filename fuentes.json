@@ -1558,6 +1558,246 @@
       }
     },
     {
+      "clave": "michoacan/codigo-civil",
+      "etiqueta": "Código Civil para el Estado de Michoacán de Ocampo",
+      "sigla": "CC Mich",
+      "tipo": "ley",
+      "parser": "articulado",
+      "medio": "Periódico Oficial del Gobierno Constitucional del Estado de Michoacán de Ocampo",
+      "indice": "http://congresomich.gob.mx/leyes/",
+      "estado": "excluida",
+      "motivo": "El encabezado del Título Cuarto («I. Efectos de las obligaciones entre las partes») queda pegado al final del artículo 1226.",
+      "fecha": "2026-12-23"
+    },
+    {
+      "clave": "michoacan/codigo-de-desarrollo-urbano",
+      "etiqueta": "Código de Desarrollo Urbano del Estado de Michoacán de Ocampo",
+      "sigla": "CDU Mich",
+      "tipo": "ley",
+      "parser": "articulado",
+      "medio": "Periódico Oficial del Gobierno Constitucional del Estado de Michoacán de Ocampo",
+      "indice": "http://congresomich.gob.mx/leyes/",
+      "url": "http://congresomich.gob.mx/file/C%C3%93DIGO-DE-DESARROLLO-URBANO-REF-8-DE-AGOSTO-DE-2023.pdf",
+      "estado": "excluida",
+      "motivo": "La revisión completa contra el PDF encontró defectos de extracción: 007-undecies: el último párrafo «Los derechos urbanos fundamentales reconocidos en este ordenamiento otorgan interés jurídico…» quedó unido a la fracción XI en el mismo párrafo. En el PDF la fracción XI termina con",
+      "fecha": "2026-12-23",
+      "pdf": {
+        "sha256": "3383a8b732707383518501ae9a4fc0e000ef23608ccf8d942fb7e42acae35b89",
+        "bytes": 1097292,
+        "etag": "\"10be4c-602f8387131a0\"",
+        "last_modified": "Tue, 15 Aug 2023 15:56:22 GMT"
+      },
+      "extractor": "af2288443d2edff0"
+    },
+    {
+      "clave": "michoacan/codigo-de-justicia-administrativa",
+      "etiqueta": "Código de Justicia Administrativa del Estado de Michoacán de Ocampo",
+      "sigla": "CJA Mich",
+      "tipo": "ley",
+      "parser": "articulado",
+      "medio": "Periódico Oficial del Gobierno Constitucional del Estado de Michoacán de Ocampo",
+      "indice": "http://congresomich.gob.mx/leyes/",
+      "url": "http://congresomich.gob.mx/file/C%C3%93DIGO-DE-JUSTICIA-ADMINISTRATIVA-REF-28-DE-AGOSTO-DE-2019.pdf",
+      "estado": "excluida",
+      "motivo": "El filtro de forma, previo a la revisión completa contra el PDF, encontró defectos de extracción: 319: la nota «(ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 18 DE JULIO DE 2017)» anota un encabezado de la estructura, no al artículo, y está entre sus párrafos",
+      "fecha": "2026-12-23",
+      "pdf": {
+        "sha256": "b9591b9433bdd819322dfe88e73dea8fd9e90f6d537c7fb21be96fdb5ee93fe6",
+        "bytes": 540073,
+        "etag": "\"83da9-59883148c7e35\"",
+        "last_modified": "Fri, 29 Nov 2019 21:40:36 GMT"
+      },
+      "extractor": "af2288443d2edff0"
+    },
+    {
+      "clave": "michoacan/codigo-de-procedimientos-civiles",
+      "etiqueta": "Código de Procedimientos Civiles del Estado de Michoacán de Ocampo",
+      "sigla": "CPC Mich",
+      "tipo": "ley",
+      "parser": "articulado",
+      "medio": "Periódico Oficial del Gobierno Constitucional del Estado de Michoacán de Ocampo",
+      "indice": "http://congresomich.gob.mx/leyes/",
+      "url": "http://congresomich.gob.mx/file/C%C3%93DIGO-DE-PROCEDIMIENTOS-CIVILES-REF-30-DE-JUNIO-DE-2020.pdf",
+      "estado": "excluida",
+      "motivo": "El filtro de forma, previo a la revisión completa contra el PDF, encontró defectos de extracción: 194: el último párrafo «De la resolución dictada por el tribunal no cabe recurso.» tiene forma de epígrafe o encabezado de lo que sigue, no de texto del artículo",
+      "fecha": "2026-12-23",
+      "pdf": {
+        "sha256": "7b9017205a1b8124a4ad64aa47a358b3e3599b28ab6d7b9fc4b89a79a1de48e0",
+        "bytes": 840094,
+        "etag": "\"cd19e-5ac4e02a0621d\"",
+        "last_modified": "Fri, 07 Aug 2020 18:45:35 GMT"
+      },
+      "extractor": "af2288443d2edff0"
+    },
+    {
+      "clave": "michoacan/codigo-electoral",
+      "etiqueta": "Código Electoral del Estado de Michoacán de Ocampo",
+      "sigla": "CE Mich",
+      "tipo": "ley",
+      "parser": "articulado",
+      "medio": "Periódico Oficial del Gobierno Constitucional del Estado de Michoacán de Ocampo",
+      "indice": "http://congresomich.gob.mx/leyes/",
+      "estado": "excluida",
+      "motivo": "Un cuadro de integrantes al final del artículo 350 («Ayuntamientos 112 56 28») queda como encabezado pegado.",
+      "fecha": "2026-12-23"
+    },
+    {
+      "clave": "michoacan/codigo-familiar",
+      "etiqueta": "Código Familiar para el Estado de Michoacán de Ocampo",
+      "sigla": "CFam Mich",
+      "tipo": "ley",
+      "parser": "articulado",
+      "medio": "Periódico Oficial del Gobierno Constitucional del Estado de Michoacán de Ocampo",
+      "indice": "http://congresomich.gob.mx/leyes/",
+      "url": "http://congresomich.gob.mx/file/CODIGO-FAMILIAR-REF-5-DE-ABRIL-DE-2021.pdf",
+      "estado": "incluida",
+      "version": "2021-04-05",
+      "unidades": 1245,
+      "pdf": {
+        "sha256": "cafe4df072b6a83b41a45811469f6b1e83202aa676b08261fdc64dd2965cbdf3",
+        "bytes": 1260970,
+        "etag": "\"133daa-5c46d16d97182\"",
+        "last_modified": "Thu, 10 Jun 2021 17:54:57 GMT"
+      },
+      "extractor": "af2288443d2edff0",
+      "extractor_sha": "37a710fdbf61ecfa9ef14d737ff0f6bb667d6a9b",
+      "alta": {
+        "fecha": "2026-12-23",
+        "via": "limpia"
+      }
+    },
+    {
+      "clave": "michoacan/codigo-fiscal",
+      "etiqueta": "Código Fiscal del Estado de Michoacán de Ocampo",
+      "sigla": "CF Mich",
+      "tipo": "ley",
+      "parser": "articulado",
+      "medio": "Periódico Oficial del Gobierno Constitucional del Estado de Michoacán de Ocampo",
+      "indice": "http://congresomich.gob.mx/leyes/",
+      "url": "http://congresomich.gob.mx/file/C%C3%93DIGO-FISCAL-DEL-ESTADO-REF-22-DE-DIC-2022.pdf",
+      "estado": "excluida",
+      "motivo": "El filtro de forma, previo a la revisión completa contra el PDF, encontró defectos de extracción: 010: el artículo absorbió a otro: su cuerpo contiene el rótulo «ARTICULO 12. La circunstancia de que por e…» y no existe archivo 012",
+      "fecha": "2026-12-23",
+      "pdf": {
+        "sha256": "71d04bd52acdf631508bdf563a9887c089c758629b887bc0a6087d5eb7d71701",
+        "bytes": 668861,
+        "etag": "\"a34bd-5f942c8594c3d\"",
+        "last_modified": "Fri, 14 Apr 2023 02:41:48 GMT"
+      },
+      "extractor": "af2288443d2edff0"
+    },
+    {
+      "clave": "michoacan/codigo-fiscal-municipal",
+      "etiqueta": "Código Fiscal Municipal del Estado de Michoacán de Ocampo",
+      "sigla": "CFM Mich",
+      "tipo": "ley",
+      "parser": "articulado",
+      "medio": "Periódico Oficial del Gobierno Constitucional del Estado de Michoacán de Ocampo",
+      "indice": "http://congresomich.gob.mx/leyes/",
+      "url": "http://congresomich.gob.mx/file/CODIGO-FISCAL-MUNICIPAL-DEL-ESTADO-REF-26-de-Octubre-de-2020.pdf",
+      "estado": "incluida",
+      "version": "2020-10-26",
+      "unidades": 195,
+      "pdf": {
+        "sha256": "8c34d7ab0bb33a55cf7afc6598ecf24e4aff59f1e4564a174731f787a874e14a",
+        "bytes": 593321,
+        "etag": "\"90da9-5d5930595ce52\"",
+        "last_modified": "Fri, 14 Jan 2022 23:18:34 GMT"
+      },
+      "extractor": "af2288443d2edff0",
+      "extractor_sha": "37a710fdbf61ecfa9ef14d737ff0f6bb667d6a9b",
+      "alta": {
+        "fecha": "2026-12-23",
+        "via": "limpia"
+      }
+    },
+    {
+      "clave": "michoacan/codigo-penal",
+      "etiqueta": "Código Penal para el Estado de Michoacán de Ocampo",
+      "sigla": "CP Mich",
+      "tipo": "ley",
+      "parser": "articulado",
+      "medio": "Periódico Oficial del Gobierno Constitucional del Estado de Michoacán de Ocampo",
+      "indice": "http://congresomich.gob.mx/leyes/",
+      "estado": "excluida",
+      "motivo": "El PDF pone el nombre del delito junto al número («Artículo 119. Homicidio de persona menor de edad») y la extracción lo omite en 23 artículos.",
+      "fecha": "2026-12-23"
+    },
+    {
+      "clave": "michoacan/ley-organica-de-la-administracion-publica",
+      "etiqueta": "Ley Orgánica de la Administración Pública del Estado de Michoacán de Ocampo",
+      "sigla": "LOAP Mich",
+      "tipo": "ley",
+      "parser": "articulado",
+      "medio": "Periódico Oficial del Gobierno Constitucional del Estado de Michoacán de Ocampo",
+      "indice": "http://congresomich.gob.mx/leyes/",
+      "url": "http://congresomich.gob.mx/file/LEY-ORG%C3%81NICA-DE-LA-ADMINISTRACI%C3%93N-P%C3%9ABLICA-REF-22-DIC-2022.pdf",
+      "estado": "incluida",
+      "version": "2022-12-22",
+      "unidades": 38,
+      "pdf": {
+        "sha256": "47bc9b93a7ced74c46cfdcf99266e3c3dc306e2acb2dc83606fd392da8f21209",
+        "bytes": 416333,
+        "etag": "\"65a4d-5f942e90a279f\"",
+        "last_modified": "Fri, 14 Apr 2023 02:50:56 GMT"
+      },
+      "extractor": "af2288443d2edff0",
+      "extractor_sha": "37a710fdbf61ecfa9ef14d737ff0f6bb667d6a9b",
+      "alta": {
+        "fecha": "2026-12-23",
+        "via": "limpia"
+      }
+    },
+    {
+      "clave": "michoacan/ley-organica-del-poder-judicial",
+      "etiqueta": "Ley Orgánica del Poder Judicial del Estado de Michoacán de Ocampo",
+      "sigla": "LOPJ Mich",
+      "tipo": "ley",
+      "parser": "articulado",
+      "medio": "Periódico Oficial del Gobierno Constitucional del Estado de Michoacán de Ocampo",
+      "indice": "http://congresomich.gob.mx/leyes/",
+      "url": "http://congresomich.gob.mx/file/LEY-ORG%C3%81NICA-DEL-PODER-JUDICIAL-REF-5-DE-JULIO-DE-2023.pdf",
+      "estado": "incluida",
+      "version": "2023-07-05",
+      "unidades": 197,
+      "pdf": {
+        "sha256": "71e98e9d1d74e582f782e9de460058e77cd3cbe3e091a51f0bfc8b535bd31ffd",
+        "bytes": 626384,
+        "etag": "\"98ed0-601912e321a59\"",
+        "last_modified": "Fri, 28 Jul 2023 19:35:17 GMT"
+      },
+      "extractor": "af2288443d2edff0",
+      "extractor_sha": "37a710fdbf61ecfa9ef14d737ff0f6bb667d6a9b",
+      "alta": {
+        "fecha": "2026-12-23",
+        "via": "limpia"
+      }
+    },
+    {
+      "clave": "michoacan/ley-organica-municipal",
+      "etiqueta": "Ley Orgánica Municipal del Estado de Michoacán de Ocampo",
+      "sigla": "LOM Mich",
+      "tipo": "ley",
+      "parser": "articulado",
+      "medio": "Periódico Oficial del Gobierno Constitucional del Estado de Michoacán de Ocampo",
+      "indice": "http://congresomich.gob.mx/leyes/",
+      "estado": "excluida",
+      "motivo": "La lista de municipios y cabeceras del artículo 3 queda como encabezado pegado.",
+      "fecha": "2026-12-23"
+    },
+    {
+      "clave": "michoacan/ley-organica-y-de-procedimientos-del-congreso",
+      "etiqueta": "Ley Orgánica y de Procedimientos del Congreso del Estado de Michoacán de Ocampo",
+      "sigla": "LOPC Mich",
+      "tipo": "ley",
+      "parser": "articulado",
+      "medio": "Periódico Oficial del Gobierno Constitucional del Estado de Michoacán de Ocampo",
+      "indice": "http://congresomich.gob.mx/leyes/",
+      "estado": "excluida",
+      "motivo": "Los nombres de capítulos derogados («Del Consejo Consultivo») quedan pegados al final de los artículos 150, 198 y 200.",
+      "fecha": "2026-12-23"
+    },
+    {
       "clave": "nuevo-leon/codigo-civil",
       "etiqueta": "Código Civil para el Estado de Nuevo León",
       "sigla": "CC NL",
