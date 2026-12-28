@@ -1,6 +1,6 @@
 {
   "fuente": "Periódico Oficial del Estado de Aguascalientes — Congreso del Estado de Aguascalientes",
-  "version": "2026-09-07",
+  "version": "2026-12-03",
   "articulos": [
     {
       "clave": "001",
@@ -926,9 +926,11 @@
       "etiqueta": "Artículo 50º A",
       "titulo": "",
       "capitulo": "CAPITULO UNDECIMO A",
-      "ultima_reforma": null,
-      "num_reformas": 0,
-      "reformas": [],
+      "ultima_reforma": "2026-12-03",
+      "num_reformas": 1,
+      "reformas": [
+        "2026-12-03"
+      ],
       "archivo": "articulos/050-a.md"
     },
     {
@@ -938,10 +940,10 @@
       "etiqueta": "Artículo 50º B",
       "titulo": "",
       "capitulo": "CAPITULO UNDECIMO A",
-      "ultima_reforma": "2023-08-08",
+      "ultima_reforma": "2026-12-03",
       "num_reformas": 1,
       "reformas": [
-        "2023-08-08"
+        "2026-12-03"
       ],
       "archivo": "articulos/050-b.md"
     },
@@ -1266,11 +1268,12 @@
       "etiqueta": "Artículo 58º Bis",
       "titulo": "",
       "capitulo": "CAPÍTULO DECIMOTERCERO",
-      "ultima_reforma": "2025-04-14",
-      "num_reformas": 2,
+      "ultima_reforma": "2026-12-03",
+      "num_reformas": 3,
       "reformas": [
         "2016-11-08",
-        "2025-04-14"
+        "2025-04-14",
+        "2026-12-03"
       ],
       "archivo": "articulos/058-bis.md"
     },
