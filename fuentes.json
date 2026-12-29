@@ -2173,8 +2173,8 @@
         "etag": "\"42031-5d4b1836e737a\"",
         "last_modified": "Mon, 03 Jan 2022 18:16:02 GMT"
       },
-      "extractor": "348bfeaf8fb9e734",
-      "extractor_sha": "9718f704c2d85a3f78b0637873039099101ec9bf",
+      "extractor": "023a105687be8460",
+      "extractor_sha": "9a0ab7c92df5212af6f82f625b3ba9ebed6f815a",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -2571,8 +2571,8 @@
         "etag": "\"634d6-5dfdbe16e545c\"",
         "last_modified": "Wed, 25 May 2022 20:25:56 GMT"
       },
-      "extractor": "348bfeaf8fb9e734",
-      "extractor_sha": "9718f704c2d85a3f78b0637873039099101ec9bf",
+      "extractor": "023a105687be8460",
+      "extractor_sha": "9a0ab7c92df5212af6f82f625b3ba9ebed6f815a",
       "alta": {
         "fecha": "2026-11-18",
         "via": "limpia"
@@ -2714,8 +2714,8 @@
         "etag": null,
         "last_modified": "Fri, 01 Aug 2025 17:39:53 GMT"
       },
-      "extractor": "348bfeaf8fb9e734",
-      "extractor_sha": "9718f704c2d85a3f78b0637873039099101ec9bf",
+      "extractor": "023a105687be8460",
+      "extractor_sha": "9a0ab7c92df5212af6f82f625b3ba9ebed6f815a",
       "alta": {
         "fecha": "2026-12-10",
         "via": "limpia"
@@ -2886,8 +2886,8 @@
         "etag": null,
         "last_modified": "Thu, 18 Apr 2024 17:56:45 GMT"
       },
-      "extractor": "348bfeaf8fb9e734",
-      "extractor_sha": "9718f704c2d85a3f78b0637873039099101ec9bf",
+      "extractor": "023a105687be8460",
+      "extractor_sha": "9a0ab7c92df5212af6f82f625b3ba9ebed6f815a",
       "alta": {
         "fecha": "2026-12-10",
         "via": "limpia"
@@ -2911,8 +2911,8 @@
         "etag": null,
         "last_modified": "Wed, 29 Jul 2026 23:41:01 GMT"
       },
-      "extractor": "348bfeaf8fb9e734",
-      "extractor_sha": "9718f704c2d85a3f78b0637873039099101ec9bf",
+      "extractor": "023a105687be8460",
+      "extractor_sha": "9a0ab7c92df5212af6f82f625b3ba9ebed6f815a",
       "alta": {
         "fecha": "2026-12-19",
         "via": "limpia"
@@ -3595,14 +3595,14 @@
       "url": "https://www.legisver.gob.mx/leyes/LeyesPDF/CCIVIL08102025SCJN.pdf",
       "estado": "excluida",
       "motivo": "La revisión completa contra el PDF encontró defectos de extracción: 005: los artículos 5° A, 5° B y 5° C (rótulos «ARTICULO 5° A/B/C», con sus notas ADICIONADO) quedaron dentro del cuerpo del artículo 5; son artículos propios del PDF y no tienen archivo; 077: la nota «(G.O. 28 DE SEPTIEMBRE DE 2010)» que el PDF pone justo antes del rótulo del artículo 78 quedó como último párrafo del 77 (sin cursiva) y falta en el 78; 688: la nota «DEROGADO, G.O. 7 DE OCTUBRE DE 2010)» que el PDF pone justo antes del rótulo del artículo 689 quedó como último párrafo del 688 y falta en el 689; 1547: la nota «(F. DE. E., G.O. 15 DE SEPTIEMBRE DE 1932)» quedó como último párrafo sin cursiva (no reconocida como nota de reforma), presentada como texto de la ley; 2210: absorbió al artículo siguiente: el PDF trae «ARTICULO 2711» (rótulo, probable errata por 2211) con «Los hijos sujetos a la patria potestad…» y quedó como párrafo «ARTICULO 2711» dentro del 2210; falta (y 1 más) Sin arreglo automático tras 3 intentos: se reintenta cuando cambie su PDF.",
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-29",
       "pdf": {
         "sha256": "b91b1668764e7e3511d9c67c6986fd62d8c5fc8c8aa1b5ce6d87951355c77fe1",
         "bytes": 3447897,
         "etag": null,
         "last_modified": null
       },
-      "extractor": "4787a5b99ecc4150",
+      "extractor": "023a105687be8460",
       "reparacion": {
         "intentos": 3,
         "agotada": true
@@ -3619,14 +3619,14 @@
       "url": "https://www.legisver.gob.mx/leyes/LeyesPDF/CDERECHOS09052025.pdf",
       "estado": "excluida",
       "motivo": "La revisión completa contra el PDF encontró defectos de extracción: 013: Art. 13 (págs. 5-17) trae múltiples defectos de maquetación: el inciso II.a.11 y el 12 (que el PDF pone tras el salto de página) quedaron unidos en un solo párrafo («11. Fraccionamiento de cementerios; 015: II. (cursos de formación inicial) quedó con el importe fuera de lugar y texto revuelto («…Secretaría de Seguridad 1.5904 UMA por hora de Pública: duración»); en B.I el importe queda en medio de la ora; 016: párrafo partido a media oración: «…que obren en los» / «1.0602 UMA expedientes administrativos, por hoja:»; 018: fracciones unidas en un solo párrafo: «3. Educación superior: 127.2327 UMA 4. Capacitación para el trabajo: 106.0273 UMA»; 019: importes desordenados dentro del texto («…artículo 55 de la Ley de Prevención y 30.0000 UMA gestión integral…»); las notas «(ADICIONADO, G.O. 17 DE SEPTIEMBRE DE 2020) 40.0000 UMA e) Registro…» y «(AD (y 24 más) Sin arreglo automático tras 3 intentos: se reintenta cuando cambie su PDF.",
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-29",
       "pdf": {
         "sha256": "eafe5441b1ef8b5807f78bff78f473872d63938ef2569e740b417ea9798a76f7",
         "bytes": 2600659,
         "etag": null,
         "last_modified": null
       },
-      "extractor": "4787a5b99ecc4150",
+      "extractor": "023a105687be8460",
       "reparacion": {
         "intentos": 3,
         "agotada": true
@@ -3668,7 +3668,7 @@
       "url": "https://www.legisver.gob.mx/leyes/LeyesPDF/CPROCEDIMIENTOSCIVILES03072020F.pdf",
       "estado": "excluida",
       "motivo": "La revisión completa contra el PDF encontró defectos de extracción: 542-l: el art. 542-LL (pág. 119, «Contra la resolución que se dicte, procederá la apelación en ambos efectos.») no tiene archivo propio: su nota «(ADICIONADO, G.O. 31 DE MARZO DE 1988)», el rótulo «ARTICULO  Sin arreglo automático tras 3 intentos: se reintenta cuando cambie su PDF.",
-      "fecha": "2026-12-28",
+      "fecha": "2026-12-29",
       "pdf": {
         "sha256": "730fd1e4af1ec177cc70f373a207f1199fe75b361fa83e596a77a54e38a0e681",
         "bytes": 2015932,
@@ -3717,7 +3717,7 @@
       "url": "https://www.legisver.gob.mx/leyes/LeyesPDF/CODIGOFINANCIEROPARAELEDODEVERACRUZ05112026.pdf",
       "estado": "excluida",
       "motivo": "La revisión completa contra el PDF encontró defectos de extracción: 009-bis: en el primer párrafo quedó la palabra suelta «Página» dentro de la frase «emitida por el Página Servicio de Administración Tributaria»; no es texto de la ley (palabra de página colada en el renglón de Sin arreglo automático tras 3 intentos: se reintenta cuando cambie su PDF.",
-      "fecha": "2026-12-28",
+      "fecha": "2026-12-29",
       "pdf": {
         "sha256": "12c1787c181824cb9a70c0dc0d99583ac454033d9679cfb4ddc0bf4e8a727831",
         "bytes": 1811581,
@@ -3780,7 +3780,7 @@
         "via": "limpia"
       },
       "revision_pendiente": {
-        "fecha": "2026-12-28",
+        "fecha": "2026-12-29",
         "motivo": "No se pudo reconstruir el PDF nuevo con el extractor de la versión publicada para separar la reforma de la corrección; se conserva el texto publicado."
       }
     },
